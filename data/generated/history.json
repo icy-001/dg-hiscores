@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 1,
+  "nextEventSeq": 13,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9391,5 +9391,138 @@
       "eventCount": 0
     }
   ],
-  "events": []
+  "events": [
+    {
+      "id": "ev_000001",
+      "timestamp": "2026-12-16T23:42:29.788Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00076",
+      "rsn": "I buy XRP",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_a_n_i_n_j_a",
+      "oldPlayerName": null,
+      "newPlayerName": "A N i n j a"
+    },
+    {
+      "id": "ev_000002",
+      "timestamp": "2026-12-16T23:42:38.363Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00092",
+      "rsn": "Ab1",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_lf",
+      "oldPlayerName": null,
+      "newPlayerName": "Lf"
+    },
+    {
+      "id": "ev_000003",
+      "timestamp": "2026-12-16T23:42:47.730Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00110",
+      "rsn": "s lf",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_uppy",
+      "oldPlayerName": null,
+      "newPlayerName": "uppy"
+    },
+    {
+      "id": "ev_000004",
+      "timestamp": "2026-12-16T23:42:54.823Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00122",
+      "rsn": "SPYxFAMILY",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_poh_seng",
+      "oldPlayerName": null,
+      "newPlayerName": "Poh Seng"
+    },
+    {
+      "id": "ev_000005",
+      "timestamp": "2026-12-16T23:43:02.785Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00108",
+      "rsn": "sexynexy69",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_alexander_xd",
+      "oldPlayerName": null,
+      "newPlayerName": "Alexander xD"
+    },
+    {
+      "id": "ev_000006",
+      "timestamp": "2026-12-16T23:43:15.266Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00135",
+      "rsn": "Blasiiiii",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_blasphemite2",
+      "oldPlayerName": null,
+      "newPlayerName": "Blasphemite2"
+    },
+    {
+      "id": "ev_000007",
+      "timestamp": "2026-12-16T23:43:22.928Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00152",
+      "rsn": "Sp7",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_sergei",
+      "oldPlayerName": null,
+      "newPlayerName": "Sergei"
+    },
+    {
+      "id": "ev_000008",
+      "timestamp": "2026-12-16T23:43:29.316Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00155",
+      "rsn": "dfq",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_raw_dawg",
+      "oldPlayerName": null,
+      "newPlayerName": "Raw Dawg"
+    },
+    {
+      "id": "ev_000009",
+      "timestamp": "2026-12-16T23:43:45.267Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00186",
+      "rsn": "Area Loot",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_viable",
+      "oldPlayerName": null,
+      "newPlayerName": "Viable"
+    },
+    {
+      "id": "ev_000010",
+      "timestamp": "2026-12-16T23:43:55.249Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00304",
+      "rsn": "MTXSucksAss",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_kevjumba",
+      "oldPlayerName": null,
+      "newPlayerName": "kevjumba"
+    },
+    {
+      "id": "ev_000011",
+      "timestamp": "2026-12-16T23:44:05.853Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00378",
+      "rsn": "holy fk yo",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_congo_natty",
+      "oldPlayerName": null,
+      "newPlayerName": "Congo Natty"
+    },
+    {
+      "id": "ev_000012",
+      "timestamp": "2026-12-16T23:44:13.753Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00678",
+      "rsn": "Asad",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_mickiemanfu",
+      "oldPlayerName": null,
+      "newPlayerName": "MickieManFu"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T23:16:42.887Z",
+  "updatedAt": "2026-12-16T23:44:13.753Z",
   "players": [
     {
       "id": "pl_born_for_dg",
@@ -132,6 +132,102 @@
       "accountIds": [
         "acc_00006",
         "acc_00030"
+      ]
+    },
+    {
+      "id": "pl_a_n_i_n_j_a",
+      "displayName": "A N i n j a",
+      "mainAccountId": "acc_00076",
+      "accountIds": [
+        "acc_00076"
+      ]
+    },
+    {
+      "id": "pl_lf",
+      "displayName": "Lf",
+      "mainAccountId": "acc_00092",
+      "accountIds": [
+        "acc_00092"
+      ]
+    },
+    {
+      "id": "pl_uppy",
+      "displayName": "uppy",
+      "mainAccountId": "acc_00110",
+      "accountIds": [
+        "acc_00110"
+      ]
+    },
+    {
+      "id": "pl_poh_seng",
+      "displayName": "Poh Seng",
+      "mainAccountId": "acc_00122",
+      "accountIds": [
+        "acc_00122"
+      ]
+    },
+    {
+      "id": "pl_alexander_xd",
+      "displayName": "Alexander xD",
+      "mainAccountId": "acc_00108",
+      "accountIds": [
+        "acc_00108"
+      ]
+    },
+    {
+      "id": "pl_blasphemite2",
+      "displayName": "Blasphemite2",
+      "mainAccountId": "acc_00135",
+      "accountIds": [
+        "acc_00135"
+      ]
+    },
+    {
+      "id": "pl_sergei",
+      "displayName": "Sergei",
+      "mainAccountId": "acc_00152",
+      "accountIds": [
+        "acc_00152"
+      ]
+    },
+    {
+      "id": "pl_raw_dawg",
+      "displayName": "Raw Dawg",
+      "mainAccountId": "acc_00155",
+      "accountIds": [
+        "acc_00155"
+      ]
+    },
+    {
+      "id": "pl_viable",
+      "displayName": "Viable",
+      "mainAccountId": "acc_00186",
+      "accountIds": [
+        "acc_00186"
+      ]
+    },
+    {
+      "id": "pl_kevjumba",
+      "displayName": "kevjumba",
+      "mainAccountId": "acc_00304",
+      "accountIds": [
+        "acc_00304"
+      ]
+    },
+    {
+      "id": "pl_congo_natty",
+      "displayName": "Congo Natty",
+      "mainAccountId": "acc_00378",
+      "accountIds": [
+        "acc_00378"
+      ]
+    },
+    {
+      "id": "pl_mickiemanfu",
+      "displayName": "MickieManFu",
+      "mainAccountId": "acc_00678",
+      "accountIds": [
+        "acc_00678"
       ]
     }
   ],
