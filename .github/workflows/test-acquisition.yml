@@ -1,0 +1,50 @@
+name: Test Acquisition
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: 'Data source to verify (api or html)'
+        required: true
+        default: 'api'
+        type: choice
+        options:
+          - api
+          - html
+      limit:
+        description: 'Number of top entries to test'
+        required: true
+        default: '40'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  verify-acquisition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Run acquisition dry-run against live official hiscores
+        run: |
+          pnpm fetch --dry-run --source="${{ inputs.source || 'api' }}" --limit="${{ inputs.limit || '40' }}" --delay=1000
+
+      - name: Run acquisition unit & fixture tests
+        run: pnpm test tests/acquisition.test.ts

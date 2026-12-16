@@ -1,0 +1,292 @@
+{
+  "content": [
+    {
+      "id": 246294,
+      "bossId": 2,
+      "size": 1,
+      "rank": 1,
+      "enrage": 0,
+      "killTimeSeconds": 282.6,
+      "timeOfKill": 1793656773,
+      "members": [
+        {
+          "name": "L2ggs"
+        }
+      ]
+    },
+    {
+      "id": 246290,
+      "bossId": 2,
+      "size": 1,
+      "rank": 2,
+      "enrage": 0,
+      "killTimeSeconds": 287.40002,
+      "timeOfKill": 1787625432,
+      "members": [
+        {
+          "name": "Fiery001"
+        }
+      ]
+    },
+    {
+      "id": 246583,
+      "bossId": 2,
+      "size": 1,
+      "rank": 3,
+      "enrage": 0,
+      "killTimeSeconds": 291.6,
+      "timeOfKill": 1785720272,
+      "members": [
+        {
+          "name": "Glue"
+        }
+      ]
+    },
+    {
+      "id": 246678,
+      "bossId": 2,
+      "size": 1,
+      "rank": 4,
+      "enrage": 0,
+      "killTimeSeconds": 295.80002,
+      "timeOfKill": 1787780346,
+      "members": [
+        {
+          "name": "Born For DG"
+        }
+      ]
+    },
+    {
+      "id": 249804,
+      "bossId": 2,
+      "size": 1,
+      "rank": 5,
+      "enrage": 0,
+      "killTimeSeconds": 298.80002,
+      "timeOfKill": 1779559530,
+      "members": [
+        {
+          "name": "Joris"
+        }
+      ]
+    },
+    {
+      "id": 253856,
+      "bossId": 2,
+      "size": 1,
+      "rank": 6,
+      "enrage": 0,
+      "killTimeSeconds": 309.6,
+      "timeOfKill": 1795483299,
+      "members": [
+        {
+          "name": "Jadan"
+        }
+      ]
+    },
+    {
+      "id": 246607,
+      "bossId": 2,
+      "size": 1,
+      "rank": 7,
+      "enrage": 0,
+      "killTimeSeconds": 311.40002,
+      "timeOfKill": 1781937680,
+      "members": [
+        {
+          "name": "Bon mi"
+        }
+      ]
+    },
+    {
+      "id": 246325,
+      "bossId": 2,
+      "size": 1,
+      "rank": 8,
+      "enrage": 0,
+      "killTimeSeconds": 312,
+      "timeOfKill": 1794756963,
+      "members": [
+        {
+          "name": "FeIix"
+        }
+      ]
+    },
+    {
+      "id": 248778,
+      "bossId": 2,
+      "size": 1,
+      "rank": 9,
+      "enrage": 0,
+      "killTimeSeconds": 312.6,
+      "timeOfKill": 1796339543,
+      "members": [
+        {
+          "name": "Shawniee"
+        }
+      ]
+    },
+    {
+      "id": 246587,
+      "bossId": 2,
+      "size": 1,
+      "rank": 10,
+      "enrage": 0,
+      "killTimeSeconds": 316.2,
+      "timeOfKill": 1781016439,
+      "members": [
+        {
+          "name": "Why"
+        }
+      ]
+    },
+    {
+      "id": 246289,
+      "bossId": 2,
+      "size": 1,
+      "rank": 11,
+      "enrage": 0,
+      "killTimeSeconds": 316.2,
+      "timeOfKill": 1791960364,
+      "members": [
+        {
+          "name": "Skerf"
+        }
+      ]
+    },
+    {
+      "id": 246874,
+      "bossId": 2,
+      "size": 1,
+      "rank": 12,
+      "enrage": 0,
+      "killTimeSeconds": 318.6,
+      "timeOfKill": 1781192550,
+      "members": [
+        {
+          "name": "Bib Bab Bob"
+        }
+      ]
+    },
+    {
+      "id": 250850,
+      "bossId": 2,
+      "size": 1,
+      "rank": 13,
+      "enrage": 0,
+      "killTimeSeconds": 319.80002,
+      "timeOfKill": 1781899370,
+      "members": [
+        {
+          "name": "Doomcore"
+        }
+      ]
+    },
+    {
+      "id": 246300,
+      "bossId": 2,
+      "size": 1,
+      "rank": 14,
+      "enrage": 0,
+      "killTimeSeconds": 324,
+      "timeOfKill": 1780184479,
+      "members": [
+        {
+          "name": "Dat James"
+        }
+      ]
+    },
+    {
+      "id": 248457,
+      "bossId": 2,
+      "size": 1,
+      "rank": 15,
+      "enrage": 0,
+      "killTimeSeconds": 325.2,
+      "timeOfKill": 1784903559,
+      "members": [
+        {
+          "name": "gedoe"
+        }
+      ]
+    },
+    {
+      "id": 249523,
+      "bossId": 2,
+      "size": 1,
+      "rank": 16,
+      "enrage": 0,
+      "killTimeSeconds": 325.2,
+      "timeOfKill": 1793661862,
+      "members": [
+        {
+          "name": "bobe"
+        }
+      ]
+    },
+    {
+      "id": 247740,
+      "bossId": 2,
+      "size": 1,
+      "rank": 17,
+      "enrage": 0,
+      "killTimeSeconds": 325.80002,
+      "timeOfKill": 1793982641,
+      "members": [
+        {
+          "name": "Proverbs 4"
+        }
+      ]
+    },
+    {
+      "id": 257514,
+      "bossId": 2,
+      "size": 1,
+      "rank": 18,
+      "enrage": 0,
+      "killTimeSeconds": 329.40002,
+      "timeOfKill": 1781396076,
+      "members": [
+        {
+          "name": "Lock Melter"
+        }
+      ]
+    },
+    {
+      "id": 247519,
+      "bossId": 2,
+      "size": 1,
+      "rank": 19,
+      "enrage": 0,
+      "killTimeSeconds": 329.40002,
+      "timeOfKill": 1790355351,
+      "members": [
+        {
+          "name": "Drin83"
+        }
+      ]
+    },
+    {
+      "id": 253805,
+      "bossId": 2,
+      "size": 1,
+      "rank": 20,
+      "enrage": 0,
+      "killTimeSeconds": 330,
+      "timeOfKill": 1785694627,
+      "members": [
+        {
+          "name": "Floorgayzer"
+        }
+      ]
+    }
+  ],
+  "totalElements": 30188,
+  "totalPages": 1510,
+  "first": true,
+  "last": false,
+  "numberOfElements": 20,
+  "number": 0,
+  "size": 20,
+  "empty": false
+}

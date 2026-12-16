@@ -1,0 +1,120 @@
+name: Update Hiscores
+
+on:
+  schedule:
+    # Run every 6 hours (UTC)
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Number of top accounts to fetch'
+        required: false
+        default: '1000'
+        type: string
+      source:
+        description: 'Acquisition source (api or html)'
+        required: false
+        default: 'api'
+        type: choice
+        options:
+          - api
+          - html
+      force_timestamp:
+        description: 'Update sync timestamp & redeploy even if rankings did not change'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hiscores-data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Fetch and validate official Solo Dungeoneering hiscores
+        id: fetch
+        run: |
+          LIMIT="${{ inputs.limit || '1000' }}"
+          SOURCE="${{ inputs.source || 'api' }}"
+          EXTRA=""
+          if [ "${{ inputs.force_timestamp }}" = "true" ]; then
+            EXTRA="--force-timestamp"
+          fi
+          pnpm fetch --limit="$LIMIT" --source="$SOURCE" --delay=1000 $EXTRA
+
+      - name: Commit generated data only when meaningful changes occur
+        id: commit
+        run: |
+          # Never touch data/manual/ in automated runs
+          git add data/generated/
+          if git diff --cached --quiet -- data/generated/; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "### Hiscores Sync Summary" >> "$GITHUB_STEP_SUMMARY"
+            echo "No meaningful ranking or curation changes detected. Existing data retained without empty commit." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
+          git commit -m "chore(data): sync solo dungeoneering hiscores (${TIMESTAMP})"
+
+          # Rebase safely in case a manual curation edit was pushed during fetch
+          if ! git pull --rebase origin main; then
+            echo "Rebase conflict detected — rebuilding generated data on top of latest main..."
+            git rebase --abort || true
+            git reset --hard origin/main
+            pnpm fetch --limit="${{ inputs.limit || '1000' }}" --source="${{ inputs.source || 'api' }}" --delay=1000
+            git add data/generated/
+            if git diff --cached --quiet -- data/generated/; then
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git commit -m "chore(data): sync solo dungeoneering hiscores (${TIMESTAMP})"
+          fi
+
+          git push origin main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "### Hiscores Sync Summary" >> "$GITHUB_STEP_SUMMARY"
+          echo "Updated \`data/generated/\` and pushed to \`main\` at **${TIMESTAMP}**." >> "$GITHUB_STEP_SUMMARY"
+
+  # Pushes created with GITHUB_TOKEN intentionally do not trigger on: push workflows.
+  # Calling deploy.yml explicitly ensures GitHub Pages updates automatically without recursive triggers.
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

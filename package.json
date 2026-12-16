@@ -1,0 +1,31 @@
+{
+  "name": "dg-hiscores",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated RuneScape 3 Solo Dungeoneering speedrunning leaderboard",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch": "tsx scripts/fetch-hiscores.ts",
+    "rebuild": "tsx scripts/rebuild-site-data.ts",
+    "admin": "tsx scripts/admin-server.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "svelte-check --tsconfig ./tsconfig.json && tsc --noEmit"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.3",
+    "@types/node": "^22.13.0",
+    "svelte": "^5.20.0",
+    "svelte-check": "^4.1.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
