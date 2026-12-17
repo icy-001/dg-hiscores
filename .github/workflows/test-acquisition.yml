@@ -44,7 +44,7 @@ jobs:
 
       - name: Run acquisition dry-run against live official hiscores
         run: |
-          pnpm fetch --dry-run --source="${{ inputs.source || 'api' }}" --limit="${{ inputs.limit || '40' }}" --delay=1000
+          pnpm run fetch -- --dry-run --source="${{ inputs.source || 'api' }}" --limit="${{ inputs.limit || '40' }}" --delay=1000
 
       - name: Run acquisition unit & fixture tests
         run: pnpm test tests/acquisition.test.ts

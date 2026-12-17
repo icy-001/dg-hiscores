@@ -48,7 +48,7 @@ function parseArgs(argv: string[]): CliOptions {
     } else if (arg.startsWith('--page-size=')) {
       opts.apiPageSize = Number.parseInt(arg.slice('--page-size='.length), 10);
     } else if (arg === '--help' || arg === '-h') {
-      console.log(`Usage: pnpm fetch [options]
+      console.log(`Usage: pnpm run fetch -- [options]
 
 Options:
   --limit <N>          Number of top accounts to fetch (default: 1000)

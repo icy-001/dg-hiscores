@@ -31,7 +31,7 @@ pnpm install
 | Command | Description |
 | --- | --- |
 | `pnpm dev` | Run the public leaderboard locally with Vite |
-| `pnpm fetch` | Fetch, validate, and process the top 1,000 official solo hiscores |
+| `pnpm run fetch` | Fetch, validate, and process the top 1,000 official solo hiscores |
 | `pnpm rebuild` | Rebuild derived `site-data.json` / `history.json` from `data/manual/curation.json` without scraping |
 | `pnpm admin` | Launch the local-only curation administration UI (`http://127.0.0.1:5174/admin.html`) |
 | `pnpm test` | Run the Vitest automated test suite |
@@ -46,15 +46,15 @@ pnpm install
 Fetch the default top 1,000 accounts using the official Jagex JSON API (~10 sequential requests with 1 second between requests):
 
 ```bash
-pnpm fetch
+pnpm run fetch
 ```
 
 Supported flags:
 
 ```bash
-pnpm fetch --limit 1000 --source api --delay 1000
-pnpm fetch --limit 100 --source html --dry-run
-pnpm fetch --force-timestamp
+pnpm run fetch -- --limit 1000 --source api --delay 1000
+pnpm run fetch -- --limit 100 --source html --dry-run
+pnpm run fetch -- --force-timestamp
 ```
 
 - `--dry-run`: Fetches and validates pages without writing any files.
@@ -187,5 +187,5 @@ GitHub automatically disables scheduled (`cron`) workflows after 60 days of repo
 ## Troubleshooting Acquisition Failures
 
 - **HTTP 429 / 503 / timeouts**: The fetcher automatically retries with exponential backoff and respects `Retry-After` headers. If Jagex experiences downtime, the workflow fails visibly while keeping the last known good dataset intact.
-- **Structure change errors (`AcquisitionStructureError`)**: If Jagex changes the JSON schema or HTML table structure, the scraper aborts before writing any files. Run **Actions → Test Acquisition** (or `pnpm fetch --dry-run --limit 20`) to inspect the exact validation error and test switching `--source html` vs `--source api`.
+- **Structure change errors (`AcquisitionStructureError`)**: If Jagex changes the JSON schema or HTML table structure, the scraper aborts before writing any files. Run **Actions → Test Acquisition** (or `pnpm run fetch -- --dry-run --limit 20`) to inspect the exact validation error and test switching `--source html` vs `--source api`.
 - **Rebase conflict in automated updates**: `update-hiscores.yml` only modifies `data/generated/` and automatically falls back to re-fetching on top of latest `main` if a concurrent manual curation push occurred during the run.

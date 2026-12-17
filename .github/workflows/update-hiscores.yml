@@ -69,7 +69,7 @@ jobs:
           if [ "${{ inputs.force_timestamp }}" = "true" ]; then
             EXTRA="--force-timestamp"
           fi
-          pnpm fetch --limit="$LIMIT" --source="$SOURCE" --delay=1000 $EXTRA
+          pnpm run fetch -- --limit="$LIMIT" --source="$SOURCE" --delay=1000 $EXTRA
 
       - name: Commit generated data only when meaningful changes occur
         id: commit
@@ -94,7 +94,7 @@ jobs:
             echo "Rebase conflict detected — rebuilding generated data on top of latest main..."
             git rebase --abort || true
             git reset --hard origin/main
-            pnpm fetch --limit="${{ inputs.limit || '1000' }}" --source="${{ inputs.source || 'api' }}" --delay=1000
+            pnpm run fetch -- --limit="${{ inputs.limit || '1000' }}" --source="${{ inputs.source || 'api' }}" --delay=1000
             git add data/generated/
             if git diff --cached --quiet -- data/generated/; then
               echo "changed=false" >> "$GITHUB_OUTPUT"
