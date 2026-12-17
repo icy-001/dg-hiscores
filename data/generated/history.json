@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 20,
+  "nextEventSeq": 23,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9407,6 +9407,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30272,
       "eventCount": 3
+    },
+    {
+      "timestamp": "2026-12-17T22:12:02.211Z",
+      "source": "api",
+      "dataHash": "bf23e50d65b208e8d39bb8e304a0b5c73886bf0d6bbeac6e1064dab7972c4c12",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30313,
+      "eventCount": 3
     }
   ],
   "events": [
@@ -9617,6 +9626,42 @@
       "type": "left_range",
       "accountId": "acc_00982",
       "rsn": "Europa 1",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 676
+    },
+    {
+      "id": "ev_000020",
+      "timestamp": "2026-12-17T22:12:02.211Z",
+      "type": "pb_improved",
+      "accountId": "acc_00124",
+      "rsn": "Indomi",
+      "oldTimeSeconds": 399,
+      "newTimeSeconds": 393,
+      "oldExactTimeSeconds": 399,
+      "newExactTimeSeconds": 393.6,
+      "improvementSeconds": 6,
+      "oldGlobalRank": 138,
+      "newGlobalRank": 136,
+      "officialCompletedAt": "2026-12-17T14:34:21.000Z"
+    },
+    {
+      "id": "ev_000021",
+      "timestamp": "2026-12-17T22:12:02.211Z",
+      "type": "first_observed",
+      "accountId": "acc_00987",
+      "rsn": "Big",
+      "globalRank": 400,
+      "timeSeconds": 543,
+      "exactTimeSeconds": 543.6,
+      "officialCompletedAt": "2026-12-17T17:34:16.000Z",
+      "jagexGroupId": 325108
+    },
+    {
+      "id": "ev_000022",
+      "timestamp": "2026-12-17T22:12:02.211Z",
+      "type": "left_range",
+      "accountId": "acc_00981",
+      "rsn": "bob yew log",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 676
     }
