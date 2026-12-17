@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 13,
+  "nextEventSeq": 17,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9389,6 +9389,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30190,
       "eventCount": 0
+    },
+    {
+      "timestamp": "2026-12-17T07:03:46.813Z",
+      "source": "api",
+      "dataHash": "ce0cfea3a44874fcc9147038746c6c26b3c3455db2c66a5dc75c9a99969adbac",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30253,
+      "eventCount": 4
     }
   ],
   "events": [
@@ -9523,6 +9532,48 @@
       "newPlayerId": "pl_mickiemanfu",
       "oldPlayerName": null,
       "newPlayerName": "MickieManFu"
+    },
+    {
+      "id": "ev_000013",
+      "timestamp": "2026-12-17T07:03:46.813Z",
+      "type": "first_observed",
+      "accountId": "acc_00984",
+      "rsn": "dongho",
+      "globalRank": 815,
+      "timeSeconds": 643,
+      "exactTimeSeconds": 643.2,
+      "officialCompletedAt": "2026-11-19T23:51:52.000Z",
+      "jagexGroupId": 292772
+    },
+    {
+      "id": "ev_000014",
+      "timestamp": "2026-12-17T07:03:46.813Z",
+      "type": "first_observed",
+      "accountId": "acc_00985",
+      "rsn": "kindatroll",
+      "globalRank": 978,
+      "timeSeconds": 672,
+      "exactTimeSeconds": 672.6,
+      "officialCompletedAt": "2026-12-16T20:56:44.000Z",
+      "jagexGroupId": 325595
+    },
+    {
+      "id": "ev_000015",
+      "timestamp": "2026-12-17T07:03:46.813Z",
+      "type": "left_range",
+      "accountId": "acc_00798",
+      "rsn": "37 Yew Bee",
+      "lastGlobalRank": 815,
+      "lastTimeSeconds": 643
+    },
+    {
+      "id": "ev_000016",
+      "timestamp": "2026-12-17T07:03:46.813Z",
+      "type": "left_range",
+      "accountId": "acc_00983",
+      "rsn": "DillenTheGuy",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 676
     }
   ]
 }

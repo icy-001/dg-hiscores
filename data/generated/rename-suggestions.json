@@ -1,5 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:09:34.409Z",
-  "suggestions": []
+  "generatedAt": "2026-12-17T07:03:46.813Z",
+  "suggestions": [
+    {
+      "id": "ren_acc_00798_acc_00984",
+      "detectedAt": "2026-12-17T07:03:46.813Z",
+      "fromAccountId": "acc_00798",
+      "toAccountId": "acc_00984",
+      "fromRsn": "37 Yew Bee",
+      "toRsn": "dongho",
+      "fromTimeSeconds": 643,
+      "toTimeSeconds": 643,
+      "fromGlobalRank": 815,
+      "toGlobalRank": 815,
+      "score": 100,
+      "confidence": "very_high",
+      "reasons": [
+        "Matching Jagex record ID (#292772)",
+        "Identical Jagex completion timestamp (2026-11-19 23:51 UTC)",
+        "Identical tick-exact floor time (10:43.2)",
+        "Between the exact same unchanged neighbors (CGIM Shaymin above, Fussell below)",
+        "Matches relative position inside 10:43 tie group (after CGIM Shaymin, before Fussell)"
+      ],
+      "ambiguousWithCount": 0,
+      "jagexGroupIdMatch": true
+    }
+  ]
 }
