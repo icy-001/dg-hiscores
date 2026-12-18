@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 23,
+  "nextEventSeq": 25,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9416,6 +9416,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30313,
       "eventCount": 3
+    },
+    {
+      "timestamp": "2026-12-18T22:07:25.792Z",
+      "source": "api",
+      "dataHash": "792e6d6433372d72b2e553346928b9f3c7a3723988cd6f85add1ac968b80d50c",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30417,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -9662,6 +9671,27 @@
       "type": "left_range",
       "accountId": "acc_00981",
       "rsn": "bob yew log",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 676
+    },
+    {
+      "id": "ev_000023",
+      "timestamp": "2026-12-18T22:07:25.792Z",
+      "type": "first_observed",
+      "accountId": "acc_00988",
+      "rsn": "snakefart77",
+      "globalRank": 982,
+      "timeSeconds": 673,
+      "exactTimeSeconds": 673.2,
+      "officialCompletedAt": "2026-12-18T14:09:27.000Z",
+      "jagexGroupId": 325459
+    },
+    {
+      "id": "ev_000024",
+      "timestamp": "2026-12-18T22:07:25.792Z",
+      "type": "left_range",
+      "accountId": "acc_00980",
+      "rsn": "CrazeFrog",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 676
     }
