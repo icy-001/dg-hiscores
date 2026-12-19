@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 25,
+  "nextEventSeq": 28,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9425,6 +9425,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30417,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2026-12-19T05:23:02.811Z",
+      "source": "api",
+      "dataHash": "d81dc1ccfb76fea6f56483331fc33d9df5e794bcc3085a69b9bc6b08e00f8fc8",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30464,
+      "eventCount": 3
     }
   ],
   "events": [
@@ -9694,6 +9703,51 @@
       "rsn": "CrazeFrog",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 676
+    },
+    {
+      "id": "ev_000025",
+      "timestamp": "2026-12-19T05:23:02.811Z",
+      "type": "pb_improved",
+      "accountId": "acc_00124",
+      "rsn": "Indomi",
+      "oldTimeSeconds": 393,
+      "newTimeSeconds": 367,
+      "oldExactTimeSeconds": 393.6,
+      "newExactTimeSeconds": 367.2,
+      "improvementSeconds": 26,
+      "oldGlobalRank": 136,
+      "newGlobalRank": 101,
+      "officialCompletedAt": "2026-12-19T01:38:02.000Z"
+    },
+    {
+      "id": "ev_000026",
+      "timestamp": "2026-12-19T05:23:02.811Z",
+      "type": "pb_improved",
+      "accountId": "acc_00436",
+      "rsn": "old rukus",
+      "oldTimeSeconds": 564,
+      "newTimeSeconds": 508,
+      "oldExactTimeSeconds": 564.6,
+      "newExactTimeSeconds": 508.8,
+      "improvementSeconds": 56,
+      "oldGlobalRank": 453,
+      "newGlobalRank": 333,
+      "officialCompletedAt": "2026-12-19T05:22:09.000Z"
+    },
+    {
+      "id": "ev_000027",
+      "timestamp": "2026-12-19T05:23:02.811Z",
+      "type": "pb_improved",
+      "accountId": "acc_00985",
+      "rsn": "kindatroll",
+      "oldTimeSeconds": 672,
+      "newTimeSeconds": 649,
+      "oldExactTimeSeconds": 672.6,
+      "newExactTimeSeconds": 649.2,
+      "improvementSeconds": 23,
+      "oldGlobalRank": 979,
+      "newGlobalRank": 849,
+      "officialCompletedAt": "2026-12-19T03:29:32.000Z"
     }
   ]
 }
