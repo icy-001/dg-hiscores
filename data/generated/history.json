@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 31,
+  "nextEventSeq": 34,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9443,6 +9443,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30496,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2026-12-19T21:26:46.730Z",
+      "source": "api",
+      "dataHash": "12d5e6f4c559088ec3d22386873c85a6bd1c565942e6a189121a3f16631f608f",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30540,
+      "eventCount": 3
     }
   ],
   "events": [
@@ -9787,6 +9796,42 @@
       "rsn": "BeepBoopDie",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 675
+    },
+    {
+      "id": "ev_000031",
+      "timestamp": "2026-12-19T21:26:46.730Z",
+      "type": "first_observed",
+      "accountId": "acc_regulator",
+      "rsn": "Regulator",
+      "globalRank": 18,
+      "timeSeconds": 329,
+      "exactTimeSeconds": 329.4,
+      "officialCompletedAt": "2026-06-14T00:14:36.000Z",
+      "jagexGroupId": 257514
+    },
+    {
+      "id": "ev_000032",
+      "timestamp": "2026-12-19T21:26:46.730Z",
+      "type": "pb_improved",
+      "accountId": "acc_00123",
+      "rsn": "piet piraaat",
+      "oldTimeSeconds": 399,
+      "newTimeSeconds": 387,
+      "oldExactTimeSeconds": 399,
+      "newExactTimeSeconds": 387,
+      "improvementSeconds": 12,
+      "oldGlobalRank": 138,
+      "newGlobalRank": 130,
+      "officialCompletedAt": "2026-12-19T14:44:12.000Z"
+    },
+    {
+      "id": "ev_000033",
+      "timestamp": "2026-12-19T21:26:46.730Z",
+      "type": "left_range",
+      "accountId": "acc_00009",
+      "rsn": "Lock Melter",
+      "lastGlobalRank": 18,
+      "lastTimeSeconds": 329
     }
   ]
 }
