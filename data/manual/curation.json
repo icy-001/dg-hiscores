@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T23:44:13.753Z",
+  "updatedAt": "2026-12-19T10:37:22.561Z",
   "players": [
     {
       "id": "pl_born_for_dg",
@@ -981,6 +981,12 @@
       ],
       "classification": "legit",
       "classificationUpdatedAt": "2026-12-16T19:09:34.411Z"
+    },
+    "acc_00124": {
+      "accountId": "acc_00124",
+      "labelRsn": "Indomi",
+      "classification": "legit",
+      "classificationUpdatedAt": "2026-12-19T10:37:21.436Z"
     }
   },
   "confirmedRenames": [],

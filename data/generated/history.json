@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 28,
+  "nextEventSeq": 29,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9748,6 +9748,15 @@
       "oldGlobalRank": 979,
       "newGlobalRank": 849,
       "officialCompletedAt": "2026-12-19T03:29:32.000Z"
+    },
+    {
+      "id": "ev_000028",
+      "timestamp": "2026-12-19T10:37:22.561Z",
+      "type": "classification_changed",
+      "accountId": "acc_00124",
+      "rsn": "Indomi",
+      "oldClassification": "not_sure",
+      "newClassification": "legit"
     }
   ]
 }
