@@ -40,6 +40,7 @@ jobs:
       contents: write
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      commit_sha: ${{ steps.commit.outputs.commit_sha }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -105,6 +106,7 @@ jobs:
 
           git push origin main
           echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "### Hiscores Sync Summary" >> "$GITHUB_STEP_SUMMARY"
           echo "Updated \`data/generated/\` and pushed to \`main\` at **${TIMESTAMP}**." >> "$GITHUB_STEP_SUMMARY"
 
@@ -114,6 +116,8 @@ jobs:
     needs: update
     if: needs.update.outputs.changed == 'true'
     uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ needs.update.outputs.commit_sha }}
     permissions:
       contents: read
       pages: write
