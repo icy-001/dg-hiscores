@@ -1,5 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:30:28.241Z",
-  "suggestions": []
+  "generatedAt": "2026-12-20T21:43:05.530Z",
+  "suggestions": [
+    {
+      "id": "ren_acc_00387_acc_00990",
+      "detectedAt": "2026-12-20T21:43:05.530Z",
+      "fromAccountId": "acc_00387",
+      "toAccountId": "acc_00990",
+      "fromRsn": "1381",
+      "toRsn": "Ferroptotic",
+      "fromTimeSeconds": 546,
+      "toTimeSeconds": 546,
+      "fromGlobalRank": 405,
+      "toGlobalRank": 405,
+      "score": 100,
+      "confidence": "very_high",
+      "reasons": [
+        "Matching Jagex record ID (#248864)",
+        "Identical Jagex completion timestamp (2026-05-23 16:21 UTC)",
+        "Identical tick-exact floor time (9:06.0)",
+        "Between the exact same unchanged neighbors (Dgin above, p0rb below)",
+        "Matches relative position inside 9:06 tie group (first in tie group, before p0rb)"
+      ],
+      "ambiguousWithCount": 0,
+      "jagexGroupIdMatch": true
+    }
+  ]
 }

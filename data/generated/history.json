@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 35,
+  "nextEventSeq": 38,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9461,6 +9461,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30611,
       "eventCount": 1
+    },
+    {
+      "timestamp": "2026-12-20T21:43:05.530Z",
+      "source": "api",
+      "dataHash": "1eb7c29f2a3a50a365c19f3deaae78f891eca5e5edb462b8491f7b3150b4bab3",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30664,
+      "eventCount": 3
     }
   ],
   "events": [
@@ -9856,6 +9865,42 @@
       "oldGlobalRank": 662,
       "newGlobalRank": 465,
       "officialCompletedAt": "2026-12-20T06:15:40.000Z"
+    },
+    {
+      "id": "ev_000035",
+      "timestamp": "2026-12-20T21:43:05.530Z",
+      "type": "pb_improved",
+      "accountId": "acc_00987",
+      "rsn": "Big",
+      "oldTimeSeconds": 543,
+      "newTimeSeconds": 466,
+      "oldExactTimeSeconds": 543.6,
+      "newExactTimeSeconds": 466.2,
+      "improvementSeconds": 77,
+      "oldGlobalRank": 401,
+      "newGlobalRank": 266,
+      "officialCompletedAt": "2026-12-20T19:02:20.000Z"
+    },
+    {
+      "id": "ev_000036",
+      "timestamp": "2026-12-20T21:43:05.530Z",
+      "type": "first_observed",
+      "accountId": "acc_00990",
+      "rsn": "Ferroptotic",
+      "globalRank": 405,
+      "timeSeconds": 546,
+      "exactTimeSeconds": 546,
+      "officialCompletedAt": "2026-05-23T16:21:32.000Z",
+      "jagexGroupId": 248864
+    },
+    {
+      "id": "ev_000037",
+      "timestamp": "2026-12-20T21:43:05.530Z",
+      "type": "left_range",
+      "accountId": "acc_00387",
+      "rsn": "1381",
+      "lastGlobalRank": 405,
+      "lastTimeSeconds": 546
     }
   ]
 }
