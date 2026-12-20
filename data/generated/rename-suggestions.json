@@ -1,29 +1,5 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T21:26:46.730Z",
-  "suggestions": [
-    {
-      "id": "ren_acc_00009_acc_regulator",
-      "detectedAt": "2026-12-19T21:26:46.730Z",
-      "fromAccountId": "acc_00009",
-      "toAccountId": "acc_regulator",
-      "fromRsn": "Lock Melter",
-      "toRsn": "Regulator",
-      "fromTimeSeconds": 329,
-      "toTimeSeconds": 329,
-      "fromGlobalRank": 18,
-      "toGlobalRank": 18,
-      "score": 100,
-      "confidence": "very_high",
-      "reasons": [
-        "Matching Jagex record ID (#257514)",
-        "Identical Jagex completion timestamp (2026-06-14 00:14 UTC)",
-        "Identical tick-exact floor time (5:29.4)",
-        "Between the exact same unchanged neighbors (Proverbs 4 above, Drin83 below)",
-        "Matches relative position inside 5:29 tie group (first in tie group, before Drin83)"
-      ],
-      "ambiguousWithCount": 0,
-      "jagexGroupIdMatch": true
-    }
-  ]
+  "generatedAt": "2026-12-20T12:30:28.241Z",
+  "suggestions": []
 }

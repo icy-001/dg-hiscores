@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 34,
+  "nextEventSeq": 35,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9452,6 +9452,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30540,
       "eventCount": 3
+    },
+    {
+      "timestamp": "2026-12-20T12:30:28.241Z",
+      "source": "api",
+      "dataHash": "47f8cccda58a3993d2140630d982a7f23a4fd18ea01431622337579bd6cf56c7",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30611,
+      "eventCount": 1
     }
   ],
   "events": [
@@ -9832,6 +9841,21 @@
       "rsn": "Lock Melter",
       "lastGlobalRank": 18,
       "lastTimeSeconds": 329
+    },
+    {
+      "id": "ev_000034",
+      "timestamp": "2026-12-20T12:30:28.241Z",
+      "type": "pb_improved",
+      "accountId": "acc_00810",
+      "rsn": "Numeracy",
+      "oldTimeSeconds": 614,
+      "newTimeSeconds": 567,
+      "oldExactTimeSeconds": 614.4,
+      "newExactTimeSeconds": 567,
+      "improvementSeconds": 47,
+      "oldGlobalRank": 662,
+      "newGlobalRank": 465,
+      "officialCompletedAt": "2026-12-20T06:15:40.000Z"
     }
   ]
 }
