@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "api",
   "sourceUrl": "https://secure.runescape.com/m=group_hiscores/v1/groups",
-  "fetchedAt": "2026-12-20T21:43:05.530Z",
-  "dataHash": "1eb7c29f2a3a50a365c19f3deaae78f891eca5e5edb462b8491f7b3150b4bab3",
+  "fetchedAt": "2026-12-21T05:49:23.428Z",
+  "dataHash": "7c72ec0205bd5e404c76356f163c557d212d5a0e76b78751a69c656dfec91514",
   "trackedLimit": 1000,
-  "totalOfficialEntries": 30664,
+  "totalOfficialEntries": 30712,
   "entries": [
     {
       "globalRank": 1,
@@ -4851,8 +4851,8 @@
     },
     {
       "globalRank": 539,
-      "rsn": "NathanVetaXI",
-      "normalizedRsn": "nathanvetaxi",
+      "rsn": "NatTea",
+      "normalizedRsn": "nattea",
       "timeSeconds": 586,
       "exactTimeSeconds": 586.8,
       "officialCompletedAt": "2026-05-19T13:20:42.000Z",

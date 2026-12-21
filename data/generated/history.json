@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 38,
+  "nextEventSeq": 40,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9470,6 +9470,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30664,
       "eventCount": 3
+    },
+    {
+      "timestamp": "2026-12-21T05:49:23.428Z",
+      "source": "api",
+      "dataHash": "7c72ec0205bd5e404c76356f163c557d212d5a0e76b78751a69c656dfec91514",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30712,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -9901,6 +9910,27 @@
       "rsn": "1381",
       "lastGlobalRank": 405,
       "lastTimeSeconds": 546
+    },
+    {
+      "id": "ev_000038",
+      "timestamp": "2026-12-21T05:49:23.428Z",
+      "type": "first_observed",
+      "accountId": "acc_00991",
+      "rsn": "NatTea",
+      "globalRank": 539,
+      "timeSeconds": 586,
+      "exactTimeSeconds": 586.8,
+      "officialCompletedAt": "2026-05-19T13:20:42.000Z",
+      "jagexGroupId": 246679
+    },
+    {
+      "id": "ev_000039",
+      "timestamp": "2026-12-21T05:49:23.428Z",
+      "type": "left_range",
+      "accountId": "acc_00521",
+      "rsn": "NathanVetaXI",
+      "lastGlobalRank": 539,
+      "lastTimeSeconds": 586
     }
   ]
 }
