@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 46,
+  "nextEventSeq": 47,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9488,6 +9488,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30798,
       "eventCount": 6
+    },
+    {
+      "timestamp": "2026-12-22T23:14:31.498Z",
+      "source": "api",
+      "dataHash": "73ce931b2e6740c151510ad1cf8881bdaef86774d4b9f86926edbb8df217d11a",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30898,
+      "eventCount": 1
     }
   ],
   "events": [
@@ -10003,6 +10012,21 @@
       "rsn": "5ukka",
       "lastGlobalRank": 551,
       "lastTimeSeconds": 590
+    },
+    {
+      "id": "ev_000046",
+      "timestamp": "2026-12-22T23:14:31.498Z",
+      "type": "pb_improved",
+      "accountId": "acc_00707",
+      "rsn": "LegenietIM",
+      "oldTimeSeconds": 626,
+      "newTimeSeconds": 587,
+      "oldExactTimeSeconds": 626.4,
+      "newExactTimeSeconds": 587.4,
+      "improvementSeconds": 39,
+      "oldGlobalRank": 726,
+      "newGlobalRank": 542,
+      "officialCompletedAt": "2026-12-22T23:08:33.000Z"
     }
   ]
 }
