@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 40,
+  "nextEventSeq": 46,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9479,6 +9479,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30712,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2026-12-22T00:44:32.213Z",
+      "source": "api",
+      "dataHash": "53b34f104560776c17179af105ec9067a609f649190d5aaab57c95f85cb23620",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30798,
+      "eventCount": 6
     }
   ],
   "events": [
@@ -9931,6 +9940,69 @@
       "rsn": "NathanVetaXI",
       "lastGlobalRank": 539,
       "lastTimeSeconds": 586
+    },
+    {
+      "id": "ev_000040",
+      "timestamp": "2026-12-22T00:44:32.213Z",
+      "type": "first_observed",
+      "accountId": "acc_00992",
+      "rsn": "Stay at Home",
+      "globalRank": 147,
+      "timeSeconds": 408,
+      "exactTimeSeconds": 408,
+      "officialCompletedAt": "2026-09-27T21:45:27.000Z",
+      "jagexGroupId": 277823
+    },
+    {
+      "id": "ev_000041",
+      "timestamp": "2026-12-22T00:44:32.213Z",
+      "type": "first_observed",
+      "accountId": "acc_00993",
+      "rsn": "SimplyKarma",
+      "globalRank": 258,
+      "timeSeconds": 462,
+      "exactTimeSeconds": 462.6,
+      "officialCompletedAt": "2026-05-29T12:14:13.000Z",
+      "jagexGroupId": 249645
+    },
+    {
+      "id": "ev_000042",
+      "timestamp": "2026-12-22T00:44:32.213Z",
+      "type": "first_observed",
+      "accountId": "acc_00994",
+      "rsn": "Jn x",
+      "globalRank": 551,
+      "timeSeconds": 590,
+      "exactTimeSeconds": 590.4,
+      "officialCompletedAt": "2026-05-19T18:41:32.000Z",
+      "jagexGroupId": 249852
+    },
+    {
+      "id": "ev_000043",
+      "timestamp": "2026-12-22T00:44:32.213Z",
+      "type": "left_range",
+      "accountId": "acc_00133",
+      "rsn": "Gold Diamond",
+      "lastGlobalRank": 147,
+      "lastTimeSeconds": 408
+    },
+    {
+      "id": "ev_000044",
+      "timestamp": "2026-12-22T00:44:32.213Z",
+      "type": "left_range",
+      "accountId": "acc_00242",
+      "rsn": "Karmy",
+      "lastGlobalRank": 258,
+      "lastTimeSeconds": 462
+    },
+    {
+      "id": "ev_000045",
+      "timestamp": "2026-12-22T00:44:32.213Z",
+      "type": "left_range",
+      "accountId": "acc_00532",
+      "rsn": "5ukka",
+      "lastGlobalRank": 551,
+      "lastTimeSeconds": 590
     }
   ]
 }
