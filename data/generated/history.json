@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 50,
+  "nextEventSeq": 53,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9506,6 +9506,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30924,
       "eventCount": 3
+    },
+    {
+      "timestamp": "2026-12-23T13:57:28.781Z",
+      "source": "api",
+      "dataHash": "2d50515999349363e8de0e6ec9909286d98241c4d1d581327deb6cf825382e4f",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30943,
+      "eventCount": 3
     }
   ],
   "events": [
@@ -10072,6 +10081,42 @@
       "rsn": "Kaigador",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 675
+    },
+    {
+      "id": "ev_000050",
+      "timestamp": "2026-12-23T13:57:28.781Z",
+      "type": "first_observed",
+      "accountId": "acc_00996",
+      "rsn": "Dan",
+      "globalRank": 3,
+      "timeSeconds": 291,
+      "exactTimeSeconds": 291.6,
+      "officialCompletedAt": "2026-08-03T01:24:32.000Z",
+      "jagexGroupId": 246583
+    },
+    {
+      "id": "ev_000051",
+      "timestamp": "2026-12-23T13:57:28.781Z",
+      "type": "pb_improved",
+      "accountId": "acc_00054",
+      "rsn": "Elwin",
+      "oldTimeSeconds": 352,
+      "newTimeSeconds": 322,
+      "oldExactTimeSeconds": 352.8,
+      "newExactTimeSeconds": 322.8,
+      "improvementSeconds": 30,
+      "oldGlobalRank": 66,
+      "newGlobalRank": 14,
+      "officialCompletedAt": "2026-12-23T11:12:48.000Z"
+    },
+    {
+      "id": "ev_000052",
+      "timestamp": "2026-12-23T13:57:28.781Z",
+      "type": "left_range",
+      "accountId": "acc_glue",
+      "rsn": "Glue",
+      "lastGlobalRank": 3,
+      "lastTimeSeconds": 291
     }
   ]
 }

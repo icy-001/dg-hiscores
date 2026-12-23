@@ -1,5 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:10:24.186Z",
-  "suggestions": []
+  "generatedAt": "2026-12-23T13:57:28.781Z",
+  "suggestions": [
+    {
+      "id": "ren_acc_glue_acc_00996",
+      "detectedAt": "2026-12-23T13:57:28.781Z",
+      "fromAccountId": "acc_glue",
+      "toAccountId": "acc_00996",
+      "fromRsn": "Glue",
+      "toRsn": "Dan",
+      "fromTimeSeconds": 291,
+      "toTimeSeconds": 291,
+      "fromGlobalRank": 3,
+      "toGlobalRank": 3,
+      "score": 100,
+      "confidence": "very_high",
+      "reasons": [
+        "Matching Jagex record ID (#246583)",
+        "Identical Jagex completion timestamp (2026-08-03 01:24 UTC)",
+        "Identical tick-exact floor time (4:51.6)",
+        "Between the exact same unchanged neighbors (Fiery001 above, Born For DG below)"
+      ],
+      "ambiguousWithCount": 0,
+      "jagexGroupIdMatch": true
+    }
+  ]
 }
