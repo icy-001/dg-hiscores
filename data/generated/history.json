@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 53,
+  "nextEventSeq": 55,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9515,6 +9515,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30943,
       "eventCount": 3
+    },
+    {
+      "timestamp": "2026-12-23T23:07:45.383Z",
+      "source": "api",
+      "dataHash": "d81f714b01db19e87cfbcd373ec952d5d3480be286eb0d656504ce8f5c2d6240",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 30988,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -10117,6 +10126,36 @@
       "rsn": "Glue",
       "lastGlobalRank": 3,
       "lastTimeSeconds": 291
+    },
+    {
+      "id": "ev_000053",
+      "timestamp": "2026-12-23T23:07:45.383Z",
+      "type": "pb_improved",
+      "accountId": "acc_00073",
+      "rsn": "ChocoCookie",
+      "oldTimeSeconds": 360,
+      "newTimeSeconds": 355,
+      "oldExactTimeSeconds": 360.6,
+      "newExactTimeSeconds": 355.2,
+      "improvementSeconds": 5,
+      "oldGlobalRank": 86,
+      "newGlobalRank": 75,
+      "officialCompletedAt": "2026-12-23T18:23:57.000Z"
+    },
+    {
+      "id": "ev_000054",
+      "timestamp": "2026-12-23T23:07:45.383Z",
+      "type": "pb_improved",
+      "accountId": "acc_00992",
+      "rsn": "Stay at Home",
+      "oldTimeSeconds": 408,
+      "newTimeSeconds": 387,
+      "oldExactTimeSeconds": 408,
+      "newExactTimeSeconds": 387,
+      "improvementSeconds": 21,
+      "oldGlobalRank": 147,
+      "newGlobalRank": 131,
+      "officialCompletedAt": "2026-12-23T20:34:19.000Z"
     }
   ]
 }
