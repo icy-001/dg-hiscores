@@ -287,6 +287,12 @@ describe('Snapshot processing, idempotency, renames, reused RSNs, range leave/re
     const boardT2 = reconstructLeaderboardAt(r2.history, t2, curation)!;
     expect(boardT2.categories.legit.map((e) => e.playerName)).toEqual(['Dan']);
     expect(boardT2.categories.not_sure.map((e) => e.playerName)).toEqual(['Glue']);
+
+    // Recent changes feed classifies > 6:15 renamed accounts (Stay at Home, 387s) as Legit, NOT Not sure!
+    const feed = buildRecentChangesFeed(r1.history, curation);
+    const stayRename = feed.find((f) => f.type === 'renamed' && f.toRsn === 'Stay at Home')!;
+    expect(stayRename).toBeDefined();
+    expect(stayRename.classification).toBe('legit');
   });
 
   it('tracks accounts leaving and re-entering the tracked range and reconstructs historical leaderboards accurately', () => {

@@ -735,7 +735,15 @@ export function buildRecentChangesFeed(
         officialCompletedAt: ev.officialCompletedAt ?? null,
       });
     } else if (ev.type === 'renamed') {
-      const eff = resolveEffectiveClassification(ev.accountId, null, null, currentCuration).effectiveClassification;
+      const afterAcc =
+        afterBoard?.all.find((a) => a.accountId === ev.accountId) ??
+        beforeBoard?.all.find((a) => a.accountId === ev.accountId);
+      const eff = resolveEffectiveClassification(
+        ev.accountId,
+        afterAcc?.timeSeconds ?? null,
+        afterAcc?.officialCompletedAt ?? null,
+        currentCuration
+      ).effectiveClassification;
       items.push({
         id: ev.id,
         timestamp: ev.timestamp,

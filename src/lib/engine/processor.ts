@@ -275,6 +275,8 @@ export function recordCurationDiffEvents(params: {
   ]);
 
   for (const accId of allAccIds) {
+    // Skip retired accounts that were merged into a permanent account via rename
+    if (registry.accounts[accId]?.mergedInto) continue;
     const oldClass: Classification = prevCuration.accounts[accId]?.classification ?? 'not_sure';
     const newClass: Classification = curation.accounts[accId]?.classification ?? 'not_sure';
     if (oldClass !== newClass) {
@@ -322,6 +324,7 @@ export function recordCurationDiffEvents(params: {
   const allOwnedAccIds = new Set([...prevOwnerMap.keys(), ...nextOwnerMap.keys()]);
 
   for (const accId of allOwnedAccIds) {
+    if (registry.accounts[accId]?.mergedInto) continue;
     const oldP = prevOwnerMap.get(accId);
     const newP = nextOwnerMap.get(accId);
     if ((oldP?.id ?? null) !== (newP?.id ?? null)) {
