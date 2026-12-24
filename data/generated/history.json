@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 68,
+  "nextEventSeq": 75,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9533,6 +9533,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31021,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2026-12-24T23:02:07.858Z",
+      "source": "api",
+      "dataHash": "663ca135ba93b8dc1b5ca05b5d9edfb7e567c93f3ab3ec39b767fc5f20aa2139",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31076,
+      "eventCount": 7
     }
   ],
   "events": [
@@ -10277,6 +10286,78 @@
       "newPlayerId": "pl_glue",
       "oldPlayerName": null,
       "newPlayerName": "Glue"
+    },
+    {
+      "id": "ev_000068",
+      "timestamp": "2026-12-24T23:02:07.858Z",
+      "type": "renamed",
+      "accountId": "acc_joris",
+      "fromRsn": "Joris",
+      "toRsn": "U Map Bro",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000069",
+      "timestamp": "2026-12-24T23:02:07.858Z",
+      "type": "renamed",
+      "accountId": "acc_00012",
+      "fromRsn": "gocr",
+      "toRsn": "Gold Corner",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000070",
+      "timestamp": "2026-12-24T23:02:07.858Z",
+      "type": "first_observed",
+      "accountId": "acc_00998",
+      "rsn": "Waxen",
+      "globalRank": 410,
+      "timeSeconds": 547,
+      "exactTimeSeconds": 547.8,
+      "officialCompletedAt": "2026-12-24T18:45:43.000Z",
+      "jagexGroupId": 328009
+    },
+    {
+      "id": "ev_000071",
+      "timestamp": "2026-12-24T23:02:07.858Z",
+      "type": "first_observed",
+      "accountId": "acc_00999",
+      "rsn": "I Wear Fury",
+      "globalRank": 545,
+      "timeSeconds": 588,
+      "exactTimeSeconds": 588,
+      "officialCompletedAt": "2026-12-24T16:57:52.000Z",
+      "jagexGroupId": 257690
+    },
+    {
+      "id": "ev_000072",
+      "timestamp": "2026-12-24T23:02:07.858Z",
+      "type": "renamed",
+      "accountId": "acc_00609",
+      "fromRsn": "Gold Corner",
+      "toRsn": "pigsmasher67",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000073",
+      "timestamp": "2026-12-24T23:02:07.858Z",
+      "type": "left_range",
+      "accountId": "acc_00975",
+      "rsn": "Stok",
+      "lastGlobalRank": 999,
+      "lastTimeSeconds": 675
+    },
+    {
+      "id": "ev_000074",
+      "timestamp": "2026-12-24T23:02:07.858Z",
+      "type": "left_range",
+      "accountId": "acc_00976",
+      "rsn": "SWG Fletch",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 675
     }
   ]
 }
