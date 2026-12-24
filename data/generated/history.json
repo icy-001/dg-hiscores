@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 55,
+  "nextEventSeq": 57,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9524,6 +9524,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 30988,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "source": "api",
+      "dataHash": "5059c05ed8556ed24cec76e56bcbb2e0f45e26ce82ef26182ca20498408e2807",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31021,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -10156,6 +10165,27 @@
       "oldGlobalRank": 147,
       "newGlobalRank": 131,
       "officialCompletedAt": "2026-12-23T20:34:19.000Z"
+    },
+    {
+      "id": "ev_000055",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "first_observed",
+      "accountId": "acc_00997",
+      "rsn": "AlmostRaptor",
+      "globalRank": 755,
+      "timeSeconds": 633,
+      "exactTimeSeconds": 633,
+      "officialCompletedAt": "2026-12-24T06:00:54.000Z",
+      "jagexGroupId": 327928
+    },
+    {
+      "id": "ev_000056",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "left_range",
+      "accountId": "acc_00977",
+      "rsn": "Black Magic",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 675
     }
   ]
 }
