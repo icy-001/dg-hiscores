@@ -204,7 +204,7 @@ export type HistoryEvent =
       fromRsn: string;
       toRsn: string;
       mergedFromAccountId?: string | null;
-      confirmedBy: 'manual';
+      confirmedBy: 'manual' | 'jagex_id';
     }
   | {
       id: string;

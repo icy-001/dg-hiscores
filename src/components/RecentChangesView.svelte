@@ -33,7 +33,7 @@
   const TYPE_LABELS: Record<RecentChangeItem['type'], string> = {
     pb_improved: 'PB Improved',
     new_entry: 'New Entry',
-    renamed: 'Confirmed Rename',
+    renamed: 'Name Change',
     reclassified: 'Reclassified',
   };
 </script>

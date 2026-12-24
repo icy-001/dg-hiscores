@@ -1,5 +1,6 @@
 import {
   applyConfirmedRenames,
+  reconcileJagexGroupIdDuplicates,
   recordCurationDiffEvents,
 } from '../src/lib/engine/processor.js';
 import { buildSiteData } from '../src/lib/engine/site-builder.js';
@@ -54,6 +55,7 @@ function main(): void {
   }
 
   const { appliedCount } = applyConfirmedRenames({ registry, history, curation });
+  const { mergedCount } = reconcileJagexGroupIdDuplicates({ registry, history, curation });
   const diffEvents = recordCurationDiffEvents({ registry, history, curation });
 
   // Filter out rename suggestions that are now confirmed or rejected
@@ -88,13 +90,13 @@ function main(): void {
     siteData,
   });
 
-  if (appliedCount > 0) {
-    // Keep curation labelRsn synced after confirmed renames
+  if (appliedCount > 0 || mergedCount > 0) {
+    // Keep curation labelRsn and deduped accountIds synced after rename merges
     writeJsonAtomic(paths.curationPath, curation, true);
   }
 
   console.log(
-    `[rebuild] Rebuilt site-data.json (${appliedCount} rename(s) applied, ${diffEvents.length} curation history event(s) logged).`
+    `[rebuild] Rebuilt site-data.json (${appliedCount} confirmed rename(s) applied, ${mergedCount} Jagex-ID duplicate(s) reconciled, ${diffEvents.length} curation history event(s) logged).`
   );
   console.log(
     `[rebuild] Curated counts — Legit: ${siteData.current.counts.legit}, Bought: ${siteData.current.counts.bought}, Not sure: ${siteData.current.counts.not_sure}, All: ${siteData.current.counts.all}`

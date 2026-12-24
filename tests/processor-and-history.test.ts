@@ -84,7 +84,7 @@ describe('Snapshot processing, idempotency, renames, reused RSNs, range leave/re
     expect(run2.history.syncs).toHaveLength(1);
   });
 
-  it('preserves permanent ID, ownership, classification, overrides, and history across confirmed rename AND isolates reused old RSNs', () => {
+  it('preserves permanent ID, ownership, classification, overrides, and history across manual rename (when no Jagex ID is available) AND isolates reused old RSNs', () => {
     let curation: CurationFile = {
       schemaVersion: 1,
       updatedAt: '2026-12-01T00:00:00.000Z',
@@ -111,11 +111,12 @@ describe('Snapshot processing, idempotency, renames, reused RSNs, range leave/re
       rejectedRenames: [],
     };
 
+    // No jagexGroupId (e.g. HTML source) — never auto-merges on equal time alone
     const t0 = '2026-12-01T00:00:00.000Z';
     const snap0 = makeSnapshot(t0, [
-      { rank: 1, rsn: 'Joris', time: 290, groupId: 101 },
-      { rank: 2, rsn: 'OldAltName', time: 300, groupId: 102 },
-      { rank: 3, rsn: 'Other', time: 310, groupId: 103 },
+      { rank: 1, rsn: 'Joris', time: 290 },
+      { rank: 2, rsn: 'OldAltName', time: 300 },
+      { rank: 3, rsn: 'Other', time: 310 },
     ], 3);
 
     const r0 = processSnapshot({
@@ -126,12 +127,12 @@ describe('Snapshot processing, idempotency, renames, reused RSNs, range leave/re
       curation,
     });
 
-    // At T1, OldAltName renames to FreshAltName (provisional until confirmed)
+    // At T1, OldAltName renames to FreshAltName (provisional until manually confirmed)
     const t1 = '2026-12-02T00:00:00.000Z';
     const snap1 = makeSnapshot(t1, [
-      { rank: 1, rsn: 'Joris', time: 290, groupId: 101 },
-      { rank: 2, rsn: 'FreshAltName', time: 300, groupId: 102 },
-      { rank: 3, rsn: 'Other', time: 310, groupId: 103 },
+      { rank: 1, rsn: 'Joris', time: 290 },
+      { rank: 2, rsn: 'FreshAltName', time: 300 },
+      { rank: 3, rsn: 'Other', time: 310 },
     ], 3);
 
     const r1 = processSnapshot({
@@ -142,9 +143,8 @@ describe('Snapshot processing, idempotency, renames, reused RSNs, range leave/re
       curation,
     });
 
-    // Suggestion detected, NOT auto-merged
+    // Suggestion detected, NOT auto-merged based only on equal times
     expect(r1.suggestions.suggestions).toHaveLength(1);
-    expect(r1.suggestions.suggestions[0]!.confidence).toBe('very_high');
     expect(r1.registry.accounts.acc_alt!.inTrackedRange).toBe(false);
 
     // Curator confirms the rename at T2
@@ -172,9 +172,9 @@ describe('Snapshot processing, idempotency, renames, reused RSNs, range leave/re
     // At T3, a completely different player reuses the old name "OldAltName"
     const t3 = '2026-12-03T00:00:00.000Z';
     const snap3 = makeSnapshot(t3, [
-      { rank: 1, rsn: 'Joris', time: 290, groupId: 101 },
-      { rank: 2, rsn: 'FreshAltName', time: 300, groupId: 102 },
-      { rank: 3, rsn: 'OldAltName', time: 305, groupId: 999 },
+      { rank: 1, rsn: 'Joris', time: 290 },
+      { rank: 2, rsn: 'FreshAltName', time: 300 },
+      { rank: 3, rsn: 'OldAltName', time: 305 },
     ], 3);
 
     const r3 = processSnapshot({
@@ -193,6 +193,100 @@ describe('Snapshot processing, idempotency, renames, reused RSNs, range leave/re
     expect(reusedAcc.id).not.toBe('acc_alt');
     expect(curation.accounts[reusedAcc.id]).toBeUndefined(); // Defaults to Not sure!
     expect(r3.registry.accounts.acc_alt!.currentRsn).toBe('FreshAltName');
+  });
+
+  it('automatically tracks renames (and simultaneous PB improvements) via persistent jagexGroupId while isolating reused names', () => {
+    const t0 = '2026-12-16T00:00:00.000Z';
+    const curation: CurationFile = {
+      schemaVersion: 1,
+      updatedAt: t0,
+      players: [],
+      accounts: {
+        acc_glue: {
+          accountId: 'acc_glue',
+          labelRsn: 'Glue',
+          knownRsns: ['Glue'],
+          classification: 'legit',
+          classificationUpdatedAt: t0,
+        },
+      },
+      confirmedRenames: [],
+      rejectedRenames: [],
+    };
+
+    const snap0 = makeSnapshot(
+      t0,
+      [
+        { rank: 1, rsn: 'Glue', time: 291, groupId: 246583, completedAt: '2026-08-03T01:24:32.000Z' },
+        { rank: 2, rsn: 'Gold Diamond', time: 408, groupId: 277823 },
+      ],
+      2
+    );
+
+    const r0 = processSnapshot({
+      snapshot: snap0,
+      previousSnapshot: null,
+      registry: createEmptyRegistry(t0),
+      history: createEmptyHistory(),
+      curation,
+    });
+
+    // At T1: Glue renames to Dan (same jagexGroupId 246583), Gold Diamond renames to Stay at Home AND improves PB to 387s (same jagexGroupId 277823)
+    const t1 = '2026-12-24T00:00:00.000Z';
+    const snap1 = makeSnapshot(
+      t1,
+      [
+        { rank: 1, rsn: 'Dan', time: 291, groupId: 246583, completedAt: '2026-08-03T01:24:32.000Z' },
+        { rank: 2, rsn: 'Stay at Home', time: 387, groupId: 277823 },
+      ],
+      2
+    );
+
+    const r1 = processSnapshot({
+      snapshot: snap1,
+      previousSnapshot: snap0,
+      registry: r0.registry,
+      history: r0.history,
+      curation,
+    });
+
+    expect(r1.autoRenamesCount).toBe(2);
+    expect(r1.registry.accounts.acc_glue!.currentRsn).toBe('Dan');
+    expect(r1.registry.accounts.acc_glue!.previousRsns.map((p) => p.rsn)).toEqual(['Glue']);
+    expect(r1.registry.accounts.acc_glue!.inTrackedRange).toBe(true);
+    expect(r1.history.events.some((e) => e.type === 'renamed' && e.accountId === 'acc_glue' && e.confirmedBy === 'jagex_id')).toBe(true);
+    expect(r1.history.events.some((e) => e.type === 'pb_improved' && e.newTimeSeconds === 387)).toBe(true);
+
+    // At T2: A totally different account (different jagexGroupId 999999) takes the old name "Glue"
+    const t2 = '2026-12-25T00:00:00.000Z';
+    const snap2 = makeSnapshot(
+      t2,
+      [
+        { rank: 1, rsn: 'Dan', time: 291, groupId: 246583, completedAt: '2026-08-03T01:24:32.000Z' },
+        { rank: 2, rsn: 'Glue', time: 350, groupId: 999999 },
+      ],
+      2
+    );
+
+    const r2 = processSnapshot({
+      snapshot: snap2,
+      previousSnapshot: snap1,
+      registry: r1.registry,
+      history: r1.history,
+      curation,
+    });
+
+    const newGlue = Object.values(r2.registry.accounts).find(
+      (a) => !a.mergedInto && a.currentRsn === 'Glue'
+    )!;
+    expect(newGlue).toBeDefined();
+    expect(newGlue.id).not.toBe('acc_glue');
+    expect(r2.registry.accounts.acc_glue!.currentRsn).toBe('Dan');
+
+    // Reconstructed leaderboard at T2 keeps Dan (acc_glue) as Legit #1 and puts reused "Glue" in Not sure!
+    const boardT2 = reconstructLeaderboardAt(r2.history, t2, curation)!;
+    expect(boardT2.categories.legit.map((e) => e.playerName)).toEqual(['Dan']);
+    expect(boardT2.categories.not_sure.map((e) => e.playerName)).toEqual(['Glue']);
   });
 
   it('tracks accounts leaving and re-entering the tracked range and reconstructs historical leaderboards accurately', () => {

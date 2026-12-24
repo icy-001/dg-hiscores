@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 57,
+  "nextEventSeq": 68,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -10186,6 +10186,117 @@
       "rsn": "Black Magic",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 675
+    },
+    {
+      "id": "ev_000057",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "renamed",
+      "accountId": "acc_glue",
+      "fromRsn": "Glue",
+      "toRsn": "Dan",
+      "mergedFromAccountId": "acc_00996",
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000058",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "renamed",
+      "accountId": "acc_regulator",
+      "fromRsn": "Lock Melter",
+      "toRsn": "Regulator",
+      "mergedFromAccountId": "acc_00009",
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000059",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "renamed",
+      "accountId": "acc_00133",
+      "fromRsn": "Gold Diamond",
+      "toRsn": "Stay at Home",
+      "mergedFromAccountId": "acc_00992",
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000060",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "renamed",
+      "accountId": "acc_00242",
+      "fromRsn": "Karmy",
+      "toRsn": "SimplyKarma",
+      "mergedFromAccountId": "acc_00993",
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000061",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "renamed",
+      "accountId": "acc_00387",
+      "fromRsn": "1381",
+      "toRsn": "Ferroptotic",
+      "mergedFromAccountId": "acc_00990",
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000062",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "renamed",
+      "accountId": "acc_00521",
+      "fromRsn": "NathanVetaXI",
+      "toRsn": "NatTea",
+      "mergedFromAccountId": "acc_00991",
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000063",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "renamed",
+      "accountId": "acc_00532",
+      "fromRsn": "5ukka",
+      "toRsn": "Jn x",
+      "mergedFromAccountId": "acc_00994",
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000064",
+      "timestamp": "2026-12-24T06:17:29.108Z",
+      "type": "renamed",
+      "accountId": "acc_00798",
+      "fromRsn": "37 Yew Bee",
+      "toRsn": "dongho",
+      "mergedFromAccountId": "acc_00984",
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000065",
+      "timestamp": "2026-12-24T06:17:30.108Z",
+      "type": "classification_changed",
+      "accountId": "acc_00009",
+      "rsn": "Lock Melter",
+      "oldClassification": "legit",
+      "newClassification": "not_sure"
+    },
+    {
+      "id": "ev_000066",
+      "timestamp": "2026-12-24T06:17:30.108Z",
+      "type": "ownership_changed",
+      "accountId": "acc_00009",
+      "rsn": "Lock Melter",
+      "oldPlayerId": "pl_old_delver",
+      "newPlayerId": null,
+      "oldPlayerName": "Pcuk",
+      "newPlayerName": null
+    },
+    {
+      "id": "ev_000067",
+      "timestamp": "2026-12-24T18:42:18.631Z",
+      "type": "ownership_changed",
+      "accountId": "acc_glue",
+      "rsn": "Dan",
+      "oldPlayerId": null,
+      "newPlayerId": "pl_glue",
+      "oldPlayerName": null,
+      "newPlayerName": "Glue"
     }
   ]
 }

@@ -51,14 +51,21 @@
     },
     "acc_glue": {
       "id": "acc_glue",
-      "currentRsn": "Glue",
-      "normalizedCurrentRsn": "glue",
-      "previousRsns": [],
+      "currentRsn": "Dan",
+      "normalizedCurrentRsn": "dan",
+      "previousRsns": [
+        {
+          "rsn": "Glue",
+          "normalizedRsn": "glue",
+          "firstSeenAt": "2026-12-16T19:09:34.409Z",
+          "lastSeenAt": "2026-12-24T06:17:29.108Z"
+        }
+      ],
       "jagexGroupId": 246583,
       "firstSeenAt": "2026-12-16T19:09:34.409Z",
-      "lastSeenAt": "2026-12-23T06:10:24.186Z",
-      "inTrackedRange": false,
-      "currentGlobalRank": null,
+      "lastSeenAt": "2026-12-24T06:17:29.108Z",
+      "inTrackedRange": true,
+      "currentGlobalRank": 3,
       "currentTimeSeconds": 291,
       "currentExactTimeSeconds": 291.6,
       "currentOfficialCompletedAt": "2026-08-03T01:24:32.000Z",
@@ -68,6 +75,13 @@
           "exactTimeSeconds": 291.6,
           "globalRank": 3,
           "observedAt": "2026-12-16T19:09:34.409Z",
+          "officialCompletedAt": "2026-08-03T01:24:32.000Z"
+        },
+        {
+          "timeSeconds": 291,
+          "exactTimeSeconds": 291.6,
+          "globalRank": 3,
+          "observedAt": "2026-12-23T13:57:28.781Z",
           "officialCompletedAt": "2026-08-03T01:24:32.000Z"
         }
       ]
@@ -392,7 +406,8 @@
           "observedAt": "2026-12-16T19:09:34.409Z",
           "officialCompletedAt": "2026-06-14T00:14:36.000Z"
         }
-      ]
+      ],
+      "mergedInto": "acc_regulator"
     },
     "acc_00010": {
       "id": "acc_00010",
@@ -3375,17 +3390,24 @@
     },
     "acc_00133": {
       "id": "acc_00133",
-      "currentRsn": "Gold Diamond",
-      "normalizedCurrentRsn": "gold diamond",
-      "previousRsns": [],
+      "currentRsn": "Stay at Home",
+      "normalizedCurrentRsn": "stay at home",
+      "previousRsns": [
+        {
+          "rsn": "Gold Diamond",
+          "normalizedRsn": "gold diamond",
+          "firstSeenAt": "2026-12-16T19:09:34.409Z",
+          "lastSeenAt": "2026-12-24T06:17:29.108Z"
+        }
+      ],
       "jagexGroupId": 277823,
       "firstSeenAt": "2026-12-16T19:09:34.409Z",
-      "lastSeenAt": "2026-12-21T05:49:23.428Z",
-      "inTrackedRange": false,
-      "currentGlobalRank": null,
-      "currentTimeSeconds": 408,
-      "currentExactTimeSeconds": 408,
-      "currentOfficialCompletedAt": "2026-09-27T21:45:27.000Z",
+      "lastSeenAt": "2026-12-24T06:17:29.108Z",
+      "inTrackedRange": true,
+      "currentGlobalRank": 131,
+      "currentTimeSeconds": 387,
+      "currentExactTimeSeconds": 387,
+      "currentOfficialCompletedAt": "2026-12-23T20:34:19.000Z",
       "performances": [
         {
           "timeSeconds": 408,
@@ -3393,6 +3415,20 @@
           "globalRank": 147,
           "observedAt": "2026-12-16T19:09:34.409Z",
           "officialCompletedAt": "2026-09-27T21:45:27.000Z"
+        },
+        {
+          "timeSeconds": 408,
+          "exactTimeSeconds": 408,
+          "globalRank": 147,
+          "observedAt": "2026-12-22T00:44:32.213Z",
+          "officialCompletedAt": "2026-09-27T21:45:27.000Z"
+        },
+        {
+          "timeSeconds": 387,
+          "exactTimeSeconds": 387,
+          "globalRank": 131,
+          "observedAt": "2026-12-23T23:07:45.383Z",
+          "officialCompletedAt": "2026-12-23T20:34:19.000Z"
         }
       ]
     },
@@ -5928,14 +5964,21 @@
     },
     "acc_00242": {
       "id": "acc_00242",
-      "currentRsn": "Karmy",
-      "normalizedCurrentRsn": "karmy",
-      "previousRsns": [],
+      "currentRsn": "SimplyKarma",
+      "normalizedCurrentRsn": "simplykarma",
+      "previousRsns": [
+        {
+          "rsn": "Karmy",
+          "normalizedRsn": "karmy",
+          "firstSeenAt": "2026-12-16T19:09:34.409Z",
+          "lastSeenAt": "2026-12-24T06:17:29.108Z"
+        }
+      ],
       "jagexGroupId": 249645,
       "firstSeenAt": "2026-12-16T19:09:34.409Z",
-      "lastSeenAt": "2026-12-21T05:49:23.428Z",
-      "inTrackedRange": false,
-      "currentGlobalRank": null,
+      "lastSeenAt": "2026-12-24T06:17:29.108Z",
+      "inTrackedRange": true,
+      "currentGlobalRank": 258,
       "currentTimeSeconds": 462,
       "currentExactTimeSeconds": 462.6,
       "currentOfficialCompletedAt": "2026-05-29T12:14:13.000Z",
@@ -5945,6 +5988,13 @@
           "exactTimeSeconds": 462.6,
           "globalRank": 258,
           "observedAt": "2026-12-16T19:09:34.409Z",
+          "officialCompletedAt": "2026-05-29T12:14:13.000Z"
+        },
+        {
+          "timeSeconds": 462,
+          "exactTimeSeconds": 462.6,
+          "globalRank": 258,
+          "observedAt": "2026-12-22T00:44:32.213Z",
           "officialCompletedAt": "2026-05-29T12:14:13.000Z"
         }
       ]
@@ -9263,14 +9313,21 @@
     },
     "acc_00387": {
       "id": "acc_00387",
-      "currentRsn": "1381",
-      "normalizedCurrentRsn": "1381",
-      "previousRsns": [],
+      "currentRsn": "Ferroptotic",
+      "normalizedCurrentRsn": "ferroptotic",
+      "previousRsns": [
+        {
+          "rsn": "1381",
+          "normalizedRsn": "1381",
+          "firstSeenAt": "2026-12-16T19:09:34.409Z",
+          "lastSeenAt": "2026-12-24T06:17:29.108Z"
+        }
+      ],
       "jagexGroupId": 248864,
       "firstSeenAt": "2026-12-16T19:09:34.409Z",
-      "lastSeenAt": "2026-12-20T12:30:28.241Z",
-      "inTrackedRange": false,
-      "currentGlobalRank": null,
+      "lastSeenAt": "2026-12-24T06:17:29.108Z",
+      "inTrackedRange": true,
+      "currentGlobalRank": 405,
       "currentTimeSeconds": 546,
       "currentExactTimeSeconds": 546,
       "currentOfficialCompletedAt": "2026-05-23T16:21:32.000Z",
@@ -9280,6 +9337,13 @@
           "exactTimeSeconds": 546,
           "globalRank": 403,
           "observedAt": "2026-12-16T19:09:34.409Z",
+          "officialCompletedAt": "2026-05-23T16:21:32.000Z"
+        },
+        {
+          "timeSeconds": 546,
+          "exactTimeSeconds": 546,
+          "globalRank": 405,
+          "observedAt": "2026-12-20T21:43:05.530Z",
           "officialCompletedAt": "2026-05-23T16:21:32.000Z"
         }
       ]
@@ -12352,14 +12416,21 @@
     },
     "acc_00521": {
       "id": "acc_00521",
-      "currentRsn": "NathanVetaXI",
-      "normalizedCurrentRsn": "nathanvetaxi",
-      "previousRsns": [],
+      "currentRsn": "NatTea",
+      "normalizedCurrentRsn": "nattea",
+      "previousRsns": [
+        {
+          "rsn": "NathanVetaXI",
+          "normalizedRsn": "nathanvetaxi",
+          "firstSeenAt": "2026-12-16T19:09:34.409Z",
+          "lastSeenAt": "2026-12-24T06:17:29.108Z"
+        }
+      ],
       "jagexGroupId": 246679,
       "firstSeenAt": "2026-12-16T19:09:34.409Z",
-      "lastSeenAt": "2026-12-20T21:43:05.530Z",
-      "inTrackedRange": false,
-      "currentGlobalRank": null,
+      "lastSeenAt": "2026-12-24T06:17:29.108Z",
+      "inTrackedRange": true,
+      "currentGlobalRank": 539,
       "currentTimeSeconds": 586,
       "currentExactTimeSeconds": 586.8,
       "currentOfficialCompletedAt": "2026-05-19T13:20:42.000Z",
@@ -12369,6 +12440,13 @@
           "exactTimeSeconds": 586.8,
           "globalRank": 537,
           "observedAt": "2026-12-16T19:09:34.409Z",
+          "officialCompletedAt": "2026-05-19T13:20:42.000Z"
+        },
+        {
+          "timeSeconds": 586,
+          "exactTimeSeconds": 586.8,
+          "globalRank": 539,
+          "observedAt": "2026-12-21T05:49:23.428Z",
           "officialCompletedAt": "2026-05-19T13:20:42.000Z"
         }
       ]
@@ -12628,14 +12706,21 @@
     },
     "acc_00532": {
       "id": "acc_00532",
-      "currentRsn": "5ukka",
-      "normalizedCurrentRsn": "5ukka",
-      "previousRsns": [],
+      "currentRsn": "Jn x",
+      "normalizedCurrentRsn": "jn x",
+      "previousRsns": [
+        {
+          "rsn": "5ukka",
+          "normalizedRsn": "5ukka",
+          "firstSeenAt": "2026-12-16T19:09:34.409Z",
+          "lastSeenAt": "2026-12-24T06:17:29.108Z"
+        }
+      ],
       "jagexGroupId": 249852,
       "firstSeenAt": "2026-12-16T19:09:34.409Z",
-      "lastSeenAt": "2026-12-21T05:49:23.428Z",
-      "inTrackedRange": false,
-      "currentGlobalRank": null,
+      "lastSeenAt": "2026-12-24T06:17:29.108Z",
+      "inTrackedRange": true,
+      "currentGlobalRank": 552,
       "currentTimeSeconds": 590,
       "currentExactTimeSeconds": 590.4,
       "currentOfficialCompletedAt": "2026-05-19T18:41:32.000Z",
@@ -12645,6 +12730,13 @@
           "exactTimeSeconds": 590.4,
           "globalRank": 549,
           "observedAt": "2026-12-16T19:09:34.409Z",
+          "officialCompletedAt": "2026-05-19T18:41:32.000Z"
+        },
+        {
+          "timeSeconds": 590,
+          "exactTimeSeconds": 590.4,
+          "globalRank": 551,
+          "observedAt": "2026-12-22T00:44:32.213Z",
           "officialCompletedAt": "2026-05-19T18:41:32.000Z"
         }
       ]
@@ -18753,14 +18845,21 @@
     },
     "acc_00798": {
       "id": "acc_00798",
-      "currentRsn": "37 Yew Bee",
-      "normalizedCurrentRsn": "37 yew bee",
-      "previousRsns": [],
+      "currentRsn": "dongho",
+      "normalizedCurrentRsn": "dongho",
+      "previousRsns": [
+        {
+          "rsn": "37 Yew Bee",
+          "normalizedRsn": "37 yew bee",
+          "firstSeenAt": "2026-12-16T19:09:34.409Z",
+          "lastSeenAt": "2026-12-24T06:17:29.108Z"
+        }
+      ],
       "jagexGroupId": 292772,
       "firstSeenAt": "2026-12-16T19:09:34.409Z",
-      "lastSeenAt": "2026-12-16T19:09:34.409Z",
-      "inTrackedRange": false,
-      "currentGlobalRank": null,
+      "lastSeenAt": "2026-12-24T06:17:29.108Z",
+      "inTrackedRange": true,
+      "currentGlobalRank": 819,
       "currentTimeSeconds": 643,
       "currentExactTimeSeconds": 643.2,
       "currentOfficialCompletedAt": "2026-11-19T23:51:52.000Z",
@@ -18770,6 +18869,13 @@
           "exactTimeSeconds": 643.2,
           "globalRank": 815,
           "observedAt": "2026-12-16T19:09:34.409Z",
+          "officialCompletedAt": "2026-11-19T23:51:52.000Z"
+        },
+        {
+          "timeSeconds": 643,
+          "exactTimeSeconds": 643.2,
+          "globalRank": 815,
+          "observedAt": "2026-12-17T07:03:46.813Z",
           "officialCompletedAt": "2026-11-19T23:51:52.000Z"
         }
       ]
@@ -23074,8 +23180,8 @@
       "jagexGroupId": 292772,
       "firstSeenAt": "2026-12-17T07:03:46.813Z",
       "lastSeenAt": "2026-12-24T06:17:29.108Z",
-      "inTrackedRange": true,
-      "currentGlobalRank": 819,
+      "inTrackedRange": false,
+      "currentGlobalRank": null,
       "currentTimeSeconds": 643,
       "currentExactTimeSeconds": 643.2,
       "currentOfficialCompletedAt": "2026-11-19T23:51:52.000Z",
@@ -23087,7 +23193,8 @@
           "observedAt": "2026-12-17T07:03:46.813Z",
           "officialCompletedAt": "2026-11-19T23:51:52.000Z"
         }
-      ]
+      ],
+      "mergedInto": "acc_00798"
     },
     "acc_00985": {
       "id": "acc_00985",
@@ -23229,9 +23336,16 @@
       "id": "acc_regulator",
       "currentRsn": "Regulator",
       "normalizedCurrentRsn": "regulator",
-      "previousRsns": [],
+      "previousRsns": [
+        {
+          "rsn": "Lock Melter",
+          "normalizedRsn": "lock melter",
+          "firstSeenAt": "2026-12-16T19:09:34.409Z",
+          "lastSeenAt": "2026-12-24T06:17:29.108Z"
+        }
+      ],
       "jagexGroupId": 257514,
-      "firstSeenAt": "2026-12-19T21:26:46.730Z",
+      "firstSeenAt": "2026-12-16T19:09:34.409Z",
       "lastSeenAt": "2026-12-24T06:17:29.108Z",
       "inTrackedRange": true,
       "currentGlobalRank": 19,
@@ -23239,6 +23353,13 @@
       "currentExactTimeSeconds": 329.4,
       "currentOfficialCompletedAt": "2026-06-14T00:14:36.000Z",
       "performances": [
+        {
+          "timeSeconds": 329,
+          "exactTimeSeconds": 329.4,
+          "globalRank": 18,
+          "observedAt": "2026-12-16T19:09:34.409Z",
+          "officialCompletedAt": "2026-06-14T00:14:36.000Z"
+        },
         {
           "timeSeconds": 329,
           "exactTimeSeconds": 329.4,
@@ -23256,8 +23377,8 @@
       "jagexGroupId": 248864,
       "firstSeenAt": "2026-12-20T21:43:05.530Z",
       "lastSeenAt": "2026-12-24T06:17:29.108Z",
-      "inTrackedRange": true,
-      "currentGlobalRank": 405,
+      "inTrackedRange": false,
+      "currentGlobalRank": null,
       "currentTimeSeconds": 546,
       "currentExactTimeSeconds": 546,
       "currentOfficialCompletedAt": "2026-05-23T16:21:32.000Z",
@@ -23269,7 +23390,8 @@
           "observedAt": "2026-12-20T21:43:05.530Z",
           "officialCompletedAt": "2026-05-23T16:21:32.000Z"
         }
-      ]
+      ],
+      "mergedInto": "acc_00387"
     },
     "acc_00991": {
       "id": "acc_00991",
@@ -23279,8 +23401,8 @@
       "jagexGroupId": 246679,
       "firstSeenAt": "2026-12-21T05:49:23.428Z",
       "lastSeenAt": "2026-12-24T06:17:29.108Z",
-      "inTrackedRange": true,
-      "currentGlobalRank": 539,
+      "inTrackedRange": false,
+      "currentGlobalRank": null,
       "currentTimeSeconds": 586,
       "currentExactTimeSeconds": 586.8,
       "currentOfficialCompletedAt": "2026-05-19T13:20:42.000Z",
@@ -23292,7 +23414,8 @@
           "observedAt": "2026-12-21T05:49:23.428Z",
           "officialCompletedAt": "2026-05-19T13:20:42.000Z"
         }
-      ]
+      ],
+      "mergedInto": "acc_00521"
     },
     "acc_00992": {
       "id": "acc_00992",
@@ -23302,8 +23425,8 @@
       "jagexGroupId": 277823,
       "firstSeenAt": "2026-12-22T00:44:32.213Z",
       "lastSeenAt": "2026-12-24T06:17:29.108Z",
-      "inTrackedRange": true,
-      "currentGlobalRank": 131,
+      "inTrackedRange": false,
+      "currentGlobalRank": null,
       "currentTimeSeconds": 387,
       "currentExactTimeSeconds": 387,
       "currentOfficialCompletedAt": "2026-12-23T20:34:19.000Z",
@@ -23322,7 +23445,8 @@
           "observedAt": "2026-12-23T23:07:45.383Z",
           "officialCompletedAt": "2026-12-23T20:34:19.000Z"
         }
-      ]
+      ],
+      "mergedInto": "acc_00133"
     },
     "acc_00993": {
       "id": "acc_00993",
@@ -23332,8 +23456,8 @@
       "jagexGroupId": 249645,
       "firstSeenAt": "2026-12-22T00:44:32.213Z",
       "lastSeenAt": "2026-12-24T06:17:29.108Z",
-      "inTrackedRange": true,
-      "currentGlobalRank": 258,
+      "inTrackedRange": false,
+      "currentGlobalRank": null,
       "currentTimeSeconds": 462,
       "currentExactTimeSeconds": 462.6,
       "currentOfficialCompletedAt": "2026-05-29T12:14:13.000Z",
@@ -23345,7 +23469,8 @@
           "observedAt": "2026-12-22T00:44:32.213Z",
           "officialCompletedAt": "2026-05-29T12:14:13.000Z"
         }
-      ]
+      ],
+      "mergedInto": "acc_00242"
     },
     "acc_00994": {
       "id": "acc_00994",
@@ -23355,8 +23480,8 @@
       "jagexGroupId": 249852,
       "firstSeenAt": "2026-12-22T00:44:32.213Z",
       "lastSeenAt": "2026-12-24T06:17:29.108Z",
-      "inTrackedRange": true,
-      "currentGlobalRank": 552,
+      "inTrackedRange": false,
+      "currentGlobalRank": null,
       "currentTimeSeconds": 590,
       "currentExactTimeSeconds": 590.4,
       "currentOfficialCompletedAt": "2026-05-19T18:41:32.000Z",
@@ -23368,7 +23493,8 @@
           "observedAt": "2026-12-22T00:44:32.213Z",
           "officialCompletedAt": "2026-05-19T18:41:32.000Z"
         }
-      ]
+      ],
+      "mergedInto": "acc_00532"
     },
     "acc_00995": {
       "id": "acc_00995",
@@ -23401,8 +23527,8 @@
       "jagexGroupId": 246583,
       "firstSeenAt": "2026-12-23T13:57:28.781Z",
       "lastSeenAt": "2026-12-24T06:17:29.108Z",
-      "inTrackedRange": true,
-      "currentGlobalRank": 3,
+      "inTrackedRange": false,
+      "currentGlobalRank": null,
       "currentTimeSeconds": 291,
       "currentExactTimeSeconds": 291.6,
       "currentOfficialCompletedAt": "2026-08-03T01:24:32.000Z",
@@ -23414,7 +23540,8 @@
           "observedAt": "2026-12-23T13:57:28.781Z",
           "officialCompletedAt": "2026-08-03T01:24:32.000Z"
         }
-      ]
+      ],
+      "mergedInto": "acc_glue"
     },
     "acc_00997": {
       "id": "acc_00997",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T10:37:22.561Z",
+  "updatedAt": "2026-12-24T18:42:18.631Z",
   "players": [
     {
       "id": "pl_born_for_dg",
@@ -50,8 +50,7 @@
         "acc_regulator",
         "acc_pcuk",
         "acc_hereditas",
-        "acc_00004",
-        "acc_00009"
+        "acc_00004"
       ]
     },
     {
@@ -229,6 +228,14 @@
       "accountIds": [
         "acc_00678"
       ]
+    },
+    {
+      "id": "pl_glue",
+      "displayName": "Glue",
+      "mainAccountId": "acc_glue",
+      "accountIds": [
+        "acc_glue"
+      ]
     }
   ],
   "accounts": {
@@ -360,7 +367,7 @@
     },
     "acc_glue": {
       "accountId": "acc_glue",
-      "labelRsn": "Glue",
+      "labelRsn": "Dan",
       "knownRsns": [
         "Glue"
       ],
@@ -444,12 +451,6 @@
       "labelRsn": "Proverbs 4",
       "classification": "legit",
       "classificationUpdatedAt": "2026-12-16T19:47:35.255Z"
-    },
-    "acc_00009": {
-      "accountId": "acc_00009",
-      "labelRsn": "Lock Melter",
-      "classification": "legit",
-      "classificationUpdatedAt": "2026-12-16T19:47:46.713Z"
     },
     "acc_00010": {
       "accountId": "acc_00010",

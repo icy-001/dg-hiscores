@@ -103,6 +103,7 @@ async function main(): Promise<void> {
     registry: store.registry,
     history: store.history,
     curation: store.curation,
+    previousSuggestions: store.suggestions,
   });
 
   if (!result.changed && !opts.forceTimestamp) {
@@ -117,7 +118,7 @@ async function main(): Promise<void> {
     latestSnapshot: effectiveLatest,
     registry: result.registry,
     history: result.history,
-    curation: store.curation,
+    curation: result.effectiveCuration,
     generatedAt: snapshot.fetchedAt,
   });
 
@@ -130,7 +131,7 @@ async function main(): Promise<void> {
   });
 
   console.log(
-    `[fetch] Updated generated data: +${result.newAccountsCount} new accounts, ${result.pbImprovementsCount} PB improvements, ${result.leftRangeCount} left range, ${result.eventsAdded} history events, ${result.suggestions.suggestions.length} rename suggestions.`
+    `[fetch] Updated generated data: +${result.newAccountsCount} new accounts, ${result.pbImprovementsCount} PB improvements, ${result.autoRenamesCount} auto-renames (Jagex ID), ${result.leftRangeCount} left range, ${result.eventsAdded} history events, ${result.suggestions.suggestions.length} rename suggestions.`
   );
   console.log(
     `[fetch] Curated counts — Legit: ${siteData.current.counts.legit}, Bought: ${siteData.current.counts.bought}, Not sure: ${siteData.current.counts.not_sure}, All: ${siteData.current.counts.all}`

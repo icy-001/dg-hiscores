@@ -844,7 +844,9 @@ export function describeHistoryEvent(ev: HistoryEvent): string {
     case 'pb_improved':
       return `Improved PB from ${formatFloorTime(ev.oldTimeSeconds)} to ${formatFloorTime(ev.newTimeSeconds)} (-${ev.improvementSeconds}s, #${ev.oldGlobalRank} → #${ev.newGlobalRank})`;
     case 'renamed':
-      return `Confirmed rename: ${ev.fromRsn} → ${ev.toRsn}`;
+      return ev.confirmedBy === 'jagex_id'
+        ? `Auto-detected rename (Jagex ID): ${ev.fromRsn} → ${ev.toRsn}`
+        : `Confirmed rename: ${ev.fromRsn} → ${ev.toRsn}`;
     case 'classification_changed':
       return `Classification changed: ${ev.oldClassification} → ${ev.newClassification}`;
     case 'performance_override_changed':
