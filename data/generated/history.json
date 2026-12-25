@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 78,
+  "nextEventSeq": 81,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9560,6 +9560,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31120,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2026-12-25T23:00:59.549Z",
+      "source": "api",
+      "dataHash": "3bf87ec197143494a3964bdba890e414eea87615d147952d15385d4468d0133c",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31160,
+      "eventCount": 3
     }
   ],
   "events": [
@@ -10421,6 +10430,46 @@
       "oldGlobalRank": 484,
       "newGlobalRank": 468,
       "officialCompletedAt": "2026-12-25T12:55:39.000Z"
+    },
+    {
+      "id": "ev_000078",
+      "timestamp": "2026-12-25T23:00:59.549Z",
+      "type": "renamed",
+      "accountId": "acc_00079",
+      "fromRsn": "Biscrits",
+      "toRsn": "This cat",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000079",
+      "timestamp": "2026-12-25T23:00:59.549Z",
+      "type": "pb_improved",
+      "accountId": "acc_00255",
+      "rsn": "Rumbler",
+      "oldTimeSeconds": 471,
+      "newTimeSeconds": 440,
+      "oldExactTimeSeconds": 471.6,
+      "newExactTimeSeconds": 440.4,
+      "improvementSeconds": 31,
+      "oldGlobalRank": 272,
+      "newGlobalRank": 212,
+      "officialCompletedAt": "2026-12-25T20:53:13.000Z"
+    },
+    {
+      "id": "ev_000080",
+      "timestamp": "2026-12-25T23:00:59.549Z",
+      "type": "pb_improved",
+      "accountId": "acc_00995",
+      "rsn": "Ragefly1602",
+      "oldTimeSeconds": 637,
+      "newTimeSeconds": 597,
+      "oldExactTimeSeconds": 637.8,
+      "newExactTimeSeconds": 597.6,
+      "improvementSeconds": 40,
+      "oldGlobalRank": 784,
+      "newGlobalRank": 588,
+      "officialCompletedAt": "2026-12-25T21:16:52.000Z"
     }
   ]
 }
