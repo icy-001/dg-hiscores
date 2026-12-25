@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 75,
+  "nextEventSeq": 76,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9542,6 +9542,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31076,
       "eventCount": 7
+    },
+    {
+      "timestamp": "2026-12-25T06:16:45.886Z",
+      "source": "api",
+      "dataHash": "e5cd7b1e3e1997de71b4aba43de437a1d51807825fca2db3a01571563d623fd2",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31104,
+      "eventCount": 1
     }
   ],
   "events": [
@@ -10358,6 +10367,21 @@
       "rsn": "SWG Fletch",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 675
+    },
+    {
+      "id": "ev_000075",
+      "timestamp": "2026-12-25T06:16:45.886Z",
+      "type": "pb_improved",
+      "accountId": "acc_00987",
+      "rsn": "Big",
+      "oldTimeSeconds": 465,
+      "newTimeSeconds": 423,
+      "oldExactTimeSeconds": 465.6,
+      "newExactTimeSeconds": 423.6,
+      "improvementSeconds": 42,
+      "oldGlobalRank": 264,
+      "newGlobalRank": 175,
+      "officialCompletedAt": "2026-12-25T02:54:16.000Z"
     }
   ]
 }

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "api",
   "sourceUrl": "https://secure.runescape.com/m=group_hiscores/v1/groups",
-  "fetchedAt": "2026-12-24T23:02:07.858Z",
-  "dataHash": "663ca135ba93b8dc1b5ca05b5d9edfb7e567c93f3ab3ec39b767fc5f20aa2139",
+  "fetchedAt": "2026-12-25T06:16:45.886Z",
+  "dataHash": "e5cd7b1e3e1997de71b4aba43de437a1d51807825fca2db3a01571563d623fd2",
   "trackedLimit": 1000,
-  "totalOfficialEntries": 31076,
+  "totalOfficialEntries": 31104,
   "entries": [
     {
       "globalRank": 1,
@@ -1575,6 +1575,15 @@
     },
     {
       "globalRank": 175,
+      "rsn": "Big",
+      "normalizedRsn": "big",
+      "timeSeconds": 423,
+      "exactTimeSeconds": 423.6,
+      "officialCompletedAt": "2026-12-25T02:54:16.000Z",
+      "jagexGroupId": 325108
+    },
+    {
+      "globalRank": 176,
       "rsn": "Lord Magords",
       "normalizedRsn": "lord magords",
       "timeSeconds": 424,
@@ -1583,7 +1592,7 @@
       "jagexGroupId": 247665
     },
     {
-      "globalRank": 176,
+      "globalRank": 177,
       "rsn": "Occ",
       "normalizedRsn": "occ",
       "timeSeconds": 424,
@@ -1592,7 +1601,7 @@
       "jagexGroupId": 246971
     },
     {
-      "globalRank": 177,
+      "globalRank": 178,
       "rsn": "Poixon Soul",
       "normalizedRsn": "poixon soul",
       "timeSeconds": 425,
@@ -1601,7 +1610,7 @@
       "jagexGroupId": 271533
     },
     {
-      "globalRank": 178,
+      "globalRank": 179,
       "rsn": "TENGU",
       "normalizedRsn": "tengu",
       "timeSeconds": 426,
@@ -1610,7 +1619,7 @@
       "jagexGroupId": 257659
     },
     {
-      "globalRank": 179,
+      "globalRank": 180,
       "rsn": "Ayl",
       "normalizedRsn": "ayl",
       "timeSeconds": 426,
@@ -1619,7 +1628,7 @@
       "jagexGroupId": 259008
     },
     {
-      "globalRank": 180,
+      "globalRank": 181,
       "rsn": "silly moona",
       "normalizedRsn": "silly moona",
       "timeSeconds": 426,
@@ -1628,7 +1637,7 @@
       "jagexGroupId": 258701
     },
     {
-      "globalRank": 181,
+      "globalRank": 182,
       "rsn": "Small Sushi",
       "normalizedRsn": "small sushi",
       "timeSeconds": 426,
@@ -1637,7 +1646,7 @@
       "jagexGroupId": 247639
     },
     {
-      "globalRank": 182,
+      "globalRank": 183,
       "rsn": "Gofok",
       "normalizedRsn": "gofok",
       "timeSeconds": 426,
@@ -1646,7 +1655,7 @@
       "jagexGroupId": 249412
     },
     {
-      "globalRank": 183,
+      "globalRank": 184,
       "rsn": "HaxorExor",
       "normalizedRsn": "haxorexor",
       "timeSeconds": 426,
@@ -1655,7 +1664,7 @@
       "jagexGroupId": 246795
     },
     {
-      "globalRank": 184,
+      "globalRank": 185,
       "rsn": "UNKNOWN",
       "normalizedRsn": "unknown",
       "timeSeconds": 427,
@@ -1664,7 +1673,7 @@
       "jagexGroupId": 246483
     },
     {
-      "globalRank": 185,
+      "globalRank": 186,
       "rsn": "Asswalt",
       "normalizedRsn": "asswalt",
       "timeSeconds": 427,
@@ -1673,7 +1682,7 @@
       "jagexGroupId": 246296
     },
     {
-      "globalRank": 186,
+      "globalRank": 187,
       "rsn": "Sodapop",
       "normalizedRsn": "sodapop",
       "timeSeconds": 427,
@@ -1682,7 +1691,7 @@
       "jagexGroupId": 248747
     },
     {
-      "globalRank": 187,
+      "globalRank": 188,
       "rsn": "Its Jord",
       "normalizedRsn": "its jord",
       "timeSeconds": 427,
@@ -1691,7 +1700,7 @@
       "jagexGroupId": 260093
     },
     {
-      "globalRank": 188,
+      "globalRank": 189,
       "rsn": "peachcobler4",
       "normalizedRsn": "peachcobler4",
       "timeSeconds": 428,
@@ -1700,7 +1709,7 @@
       "jagexGroupId": 268636
     },
     {
-      "globalRank": 189,
+      "globalRank": 190,
       "rsn": "Deb",
       "normalizedRsn": "deb",
       "timeSeconds": 428,
@@ -1709,7 +1718,7 @@
       "jagexGroupId": 246539
     },
     {
-      "globalRank": 190,
+      "globalRank": 191,
       "rsn": "Calculus",
       "normalizedRsn": "calculus",
       "timeSeconds": 430,
@@ -1718,7 +1727,7 @@
       "jagexGroupId": 247387
     },
     {
-      "globalRank": 191,
+      "globalRank": 192,
       "rsn": "Sleepy meh",
       "normalizedRsn": "sleepy meh",
       "timeSeconds": 430,
@@ -1727,7 +1736,7 @@
       "jagexGroupId": 246756
     },
     {
-      "globalRank": 192,
+      "globalRank": 193,
       "rsn": "A Neb",
       "normalizedRsn": "a neb",
       "timeSeconds": 432,
@@ -1736,7 +1745,7 @@
       "jagexGroupId": 246818
     },
     {
-      "globalRank": 193,
+      "globalRank": 194,
       "rsn": "Infern0 Her0",
       "normalizedRsn": "infern0 her0",
       "timeSeconds": 432,
@@ -1745,7 +1754,7 @@
       "jagexGroupId": 249124
     },
     {
-      "globalRank": 194,
+      "globalRank": 195,
       "rsn": "No Nugs",
       "normalizedRsn": "no nugs",
       "timeSeconds": 432,
@@ -1754,7 +1763,7 @@
       "jagexGroupId": 246359
     },
     {
-      "globalRank": 195,
+      "globalRank": 196,
       "rsn": "farlyn",
       "normalizedRsn": "farlyn",
       "timeSeconds": 432,
@@ -1763,7 +1772,7 @@
       "jagexGroupId": 261481
     },
     {
-      "globalRank": 196,
+      "globalRank": 197,
       "rsn": "Olly",
       "normalizedRsn": "olly",
       "timeSeconds": 432,
@@ -1772,7 +1781,7 @@
       "jagexGroupId": 246440
     },
     {
-      "globalRank": 197,
+      "globalRank": 198,
       "rsn": "NotsoHardIM",
       "normalizedRsn": "notsohardim",
       "timeSeconds": 432,
@@ -1781,7 +1790,7 @@
       "jagexGroupId": 249025
     },
     {
-      "globalRank": 198,
+      "globalRank": 199,
       "rsn": "Warped Wedge",
       "normalizedRsn": "warped wedge",
       "timeSeconds": 433,
@@ -1790,7 +1799,7 @@
       "jagexGroupId": 254619
     },
     {
-      "globalRank": 199,
+      "globalRank": 200,
       "rsn": "Great Wally",
       "normalizedRsn": "great wally",
       "timeSeconds": 433,
@@ -1799,7 +1808,7 @@
       "jagexGroupId": 259591
     },
     {
-      "globalRank": 200,
+      "globalRank": 201,
       "rsn": "J00stie",
       "normalizedRsn": "j00stie",
       "timeSeconds": 434,
@@ -1808,7 +1817,7 @@
       "jagexGroupId": 246413
     },
     {
-      "globalRank": 201,
+      "globalRank": 202,
       "rsn": "Dumb Pvmer",
       "normalizedRsn": "dumb pvmer",
       "timeSeconds": 434,
@@ -1817,7 +1826,7 @@
       "jagexGroupId": 248496
     },
     {
-      "globalRank": 202,
+      "globalRank": 203,
       "rsn": "Area Loot",
       "normalizedRsn": "area loot",
       "timeSeconds": 434,
@@ -1826,7 +1835,7 @@
       "jagexGroupId": 267390
     },
     {
-      "globalRank": 203,
+      "globalRank": 204,
       "rsn": "Indi Jone",
       "normalizedRsn": "indi jone",
       "timeSeconds": 434,
@@ -1835,7 +1844,7 @@
       "jagexGroupId": 261449
     },
     {
-      "globalRank": 204,
+      "globalRank": 205,
       "rsn": "Fedal",
       "normalizedRsn": "fedal",
       "timeSeconds": 435,
@@ -1844,7 +1853,7 @@
       "jagexGroupId": 247513
     },
     {
-      "globalRank": 205,
+      "globalRank": 206,
       "rsn": "Help me100",
       "normalizedRsn": "help me100",
       "timeSeconds": 435,
@@ -1853,7 +1862,7 @@
       "jagexGroupId": 246702
     },
     {
-      "globalRank": 206,
+      "globalRank": 207,
       "rsn": "Huntslayer70",
       "normalizedRsn": "huntslayer70",
       "timeSeconds": 435,
@@ -1862,7 +1871,7 @@
       "jagexGroupId": 258821
     },
     {
-      "globalRank": 207,
+      "globalRank": 208,
       "rsn": "Legions Burn",
       "normalizedRsn": "legions burn",
       "timeSeconds": 436,
@@ -1871,7 +1880,7 @@
       "jagexGroupId": 247054
     },
     {
-      "globalRank": 208,
+      "globalRank": 209,
       "rsn": "Chaudret",
       "normalizedRsn": "chaudret",
       "timeSeconds": 439,
@@ -1880,7 +1889,7 @@
       "jagexGroupId": 250054
     },
     {
-      "globalRank": 209,
+      "globalRank": 210,
       "rsn": "Lord Hugo",
       "normalizedRsn": "lord hugo",
       "timeSeconds": 439,
@@ -1889,7 +1898,7 @@
       "jagexGroupId": 247905
     },
     {
-      "globalRank": 210,
+      "globalRank": 211,
       "rsn": "jiipee",
       "normalizedRsn": "jiipee",
       "timeSeconds": 440,
@@ -1898,7 +1907,7 @@
       "jagexGroupId": 252516
     },
     {
-      "globalRank": 211,
+      "globalRank": 212,
       "rsn": "Herfenblerg",
       "normalizedRsn": "herfenblerg",
       "timeSeconds": 441,
@@ -1907,7 +1916,7 @@
       "jagexGroupId": 246618
     },
     {
-      "globalRank": 212,
+      "globalRank": 213,
       "rsn": "Shadowstream",
       "normalizedRsn": "shadowstream",
       "timeSeconds": 441,
@@ -1916,7 +1925,7 @@
       "jagexGroupId": 249474
     },
     {
-      "globalRank": 213,
+      "globalRank": 214,
       "rsn": "Alexander xD",
       "normalizedRsn": "alexander xd",
       "timeSeconds": 441,
@@ -1925,7 +1934,7 @@
       "jagexGroupId": 305730
     },
     {
-      "globalRank": 214,
+      "globalRank": 215,
       "rsn": "Kobalt Inu",
       "normalizedRsn": "kobalt inu",
       "timeSeconds": 442,
@@ -1934,7 +1943,7 @@
       "jagexGroupId": 254672
     },
     {
-      "globalRank": 215,
+      "globalRank": 216,
       "rsn": "BowManLucker",
       "normalizedRsn": "bowmanlucker",
       "timeSeconds": 442,
@@ -1943,7 +1952,7 @@
       "jagexGroupId": 257816
     },
     {
-      "globalRank": 216,
+      "globalRank": 217,
       "rsn": "Trollster",
       "normalizedRsn": "trollster",
       "timeSeconds": 443,
@@ -1952,7 +1961,7 @@
       "jagexGroupId": 247749
     },
     {
-      "globalRank": 217,
+      "globalRank": 218,
       "rsn": "sam e d",
       "normalizedRsn": "sam e d",
       "timeSeconds": 443,
@@ -1961,7 +1970,7 @@
       "jagexGroupId": 259199
     },
     {
-      "globalRank": 218,
+      "globalRank": 219,
       "rsn": "Lu u ca",
       "normalizedRsn": "lu u ca",
       "timeSeconds": 443,
@@ -1970,7 +1979,7 @@
       "jagexGroupId": 249420
     },
     {
-      "globalRank": 219,
+      "globalRank": 220,
       "rsn": "iWings",
       "normalizedRsn": "iwings",
       "timeSeconds": 444,
@@ -1979,7 +1988,7 @@
       "jagexGroupId": 247776
     },
     {
-      "globalRank": 220,
+      "globalRank": 221,
       "rsn": "Blueberry",
       "normalizedRsn": "blueberry",
       "timeSeconds": 447,
@@ -1988,7 +1997,7 @@
       "jagexGroupId": 249537
     },
     {
-      "globalRank": 221,
+      "globalRank": 222,
       "rsn": "Yuri Sama",
       "normalizedRsn": "yuri sama",
       "timeSeconds": 447,
@@ -1997,7 +2006,7 @@
       "jagexGroupId": 282246
     },
     {
-      "globalRank": 222,
+      "globalRank": 223,
       "rsn": "Mbater",
       "normalizedRsn": "mbater",
       "timeSeconds": 448,
@@ -2006,7 +2015,7 @@
       "jagexGroupId": 271527
     },
     {
-      "globalRank": 223,
+      "globalRank": 224,
       "rsn": "Degana",
       "normalizedRsn": "degana",
       "timeSeconds": 448,
@@ -2015,7 +2024,7 @@
       "jagexGroupId": 302968
     },
     {
-      "globalRank": 224,
+      "globalRank": 225,
       "rsn": "Popoyoi",
       "normalizedRsn": "popoyoi",
       "timeSeconds": 449,
@@ -2024,7 +2033,7 @@
       "jagexGroupId": 252548
     },
     {
-      "globalRank": 225,
+      "globalRank": 226,
       "rsn": "Parselmouth",
       "normalizedRsn": "parselmouth",
       "timeSeconds": 449,
@@ -2033,7 +2042,7 @@
       "jagexGroupId": 256552
     },
     {
-      "globalRank": 226,
+      "globalRank": 227,
       "rsn": "821",
       "normalizedRsn": "821",
       "timeSeconds": 450,
@@ -2042,7 +2051,7 @@
       "jagexGroupId": 253227
     },
     {
-      "globalRank": 227,
+      "globalRank": 228,
       "rsn": "150 Enjoyer",
       "normalizedRsn": "150 enjoyer",
       "timeSeconds": 450,
@@ -2051,7 +2060,7 @@
       "jagexGroupId": 247523
     },
     {
-      "globalRank": 228,
+      "globalRank": 229,
       "rsn": "Ritchi",
       "normalizedRsn": "ritchi",
       "timeSeconds": 451,
@@ -2060,7 +2069,7 @@
       "jagexGroupId": 247441
     },
     {
-      "globalRank": 229,
+      "globalRank": 230,
       "rsn": "Levi is 69",
       "normalizedRsn": "levi is 69",
       "timeSeconds": 451,
@@ -2069,7 +2078,7 @@
       "jagexGroupId": 247649
     },
     {
-      "globalRank": 230,
+      "globalRank": 231,
       "rsn": "ojke",
       "normalizedRsn": "ojke",
       "timeSeconds": 451,
@@ -2078,7 +2087,7 @@
       "jagexGroupId": 260132
     },
     {
-      "globalRank": 231,
+      "globalRank": 232,
       "rsn": "itzB",
       "normalizedRsn": "itzb",
       "timeSeconds": 451,
@@ -2087,7 +2096,7 @@
       "jagexGroupId": 246796
     },
     {
-      "globalRank": 232,
+      "globalRank": 233,
       "rsn": "Pepo",
       "normalizedRsn": "pepo",
       "timeSeconds": 452,
@@ -2096,7 +2105,7 @@
       "jagexGroupId": 246550
     },
     {
-      "globalRank": 233,
+      "globalRank": 234,
       "rsn": "BHAV3SH",
       "normalizedRsn": "bhav3sh",
       "timeSeconds": 452,
@@ -2105,7 +2114,7 @@
       "jagexGroupId": 247300
     },
     {
-      "globalRank": 234,
+      "globalRank": 235,
       "rsn": "Saint X",
       "normalizedRsn": "saint x",
       "timeSeconds": 452,
@@ -2114,7 +2123,7 @@
       "jagexGroupId": 250829
     },
     {
-      "globalRank": 235,
+      "globalRank": 236,
       "rsn": "Tyxer",
       "normalizedRsn": "tyxer",
       "timeSeconds": 452,
@@ -2123,7 +2132,7 @@
       "jagexGroupId": 283702
     },
     {
-      "globalRank": 236,
+      "globalRank": 237,
       "rsn": "Tigermastres",
       "normalizedRsn": "tigermastres",
       "timeSeconds": 453,
@@ -2132,7 +2141,7 @@
       "jagexGroupId": 251587
     },
     {
-      "globalRank": 237,
+      "globalRank": 238,
       "rsn": "Flieterke",
       "normalizedRsn": "flieterke",
       "timeSeconds": 453,
@@ -2141,7 +2150,7 @@
       "jagexGroupId": 247557
     },
     {
-      "globalRank": 238,
+      "globalRank": 239,
       "rsn": "Dizzy bnuuy",
       "normalizedRsn": "dizzy bnuuy",
       "timeSeconds": 453,
@@ -2150,7 +2159,7 @@
       "jagexGroupId": 246586
     },
     {
-      "globalRank": 239,
+      "globalRank": 240,
       "rsn": "PinkRoses",
       "normalizedRsn": "pinkroses",
       "timeSeconds": 453,
@@ -2159,7 +2168,7 @@
       "jagexGroupId": 247331
     },
     {
-      "globalRank": 240,
+      "globalRank": 241,
       "rsn": "Prismatist",
       "normalizedRsn": "prismatist",
       "timeSeconds": 453,
@@ -2168,7 +2177,7 @@
       "jagexGroupId": 248539
     },
     {
-      "globalRank": 241,
+      "globalRank": 242,
       "rsn": "LittlePk Br",
       "normalizedRsn": "littlepk br",
       "timeSeconds": 454,
@@ -2177,7 +2186,7 @@
       "jagexGroupId": 246491
     },
     {
-      "globalRank": 242,
+      "globalRank": 243,
       "rsn": "Unsolved",
       "normalizedRsn": "unsolved",
       "timeSeconds": 454,
@@ -2186,7 +2195,7 @@
       "jagexGroupId": 262727
     },
     {
-      "globalRank": 243,
+      "globalRank": 244,
       "rsn": "Mad Old Elf",
       "normalizedRsn": "mad old elf",
       "timeSeconds": 454,
@@ -2195,7 +2204,7 @@
       "jagexGroupId": 256835
     },
     {
-      "globalRank": 244,
+      "globalRank": 245,
       "rsn": "Gims hc",
       "normalizedRsn": "gims hc",
       "timeSeconds": 454,
@@ -2204,7 +2213,7 @@
       "jagexGroupId": 270628
     },
     {
-      "globalRank": 245,
+      "globalRank": 246,
       "rsn": "Ezk",
       "normalizedRsn": "ezk",
       "timeSeconds": 454,
@@ -2213,7 +2222,7 @@
       "jagexGroupId": 293427
     },
     {
-      "globalRank": 246,
+      "globalRank": 247,
       "rsn": "Zygamew",
       "normalizedRsn": "zygamew",
       "timeSeconds": 455,
@@ -2222,7 +2231,7 @@
       "jagexGroupId": 251318
     },
     {
-      "globalRank": 247,
+      "globalRank": 248,
       "rsn": "TrevMain",
       "normalizedRsn": "trevmain",
       "timeSeconds": 455,
@@ -2231,7 +2240,7 @@
       "jagexGroupId": 249350
     },
     {
-      "globalRank": 248,
+      "globalRank": 249,
       "rsn": "Robino",
       "normalizedRsn": "robino",
       "timeSeconds": 456,
@@ -2240,7 +2249,7 @@
       "jagexGroupId": 250151
     },
     {
-      "globalRank": 249,
+      "globalRank": 250,
       "rsn": "Shrug",
       "normalizedRsn": "shrug",
       "timeSeconds": 456,
@@ -2249,7 +2258,7 @@
       "jagexGroupId": 248308
     },
     {
-      "globalRank": 250,
+      "globalRank": 251,
       "rsn": "Drhakenkin",
       "normalizedRsn": "drhakenkin",
       "timeSeconds": 457,
@@ -2258,7 +2267,7 @@
       "jagexGroupId": 246784
     },
     {
-      "globalRank": 251,
+      "globalRank": 252,
       "rsn": "Reditel",
       "normalizedRsn": "reditel",
       "timeSeconds": 457,
@@ -2267,7 +2276,7 @@
       "jagexGroupId": 246356
     },
     {
-      "globalRank": 252,
+      "globalRank": 253,
       "rsn": "Iron Daan",
       "normalizedRsn": "iron daan",
       "timeSeconds": 458,
@@ -2276,7 +2285,7 @@
       "jagexGroupId": 247361
     },
     {
-      "globalRank": 253,
+      "globalRank": 254,
       "rsn": "Gerblore",
       "normalizedRsn": "gerblore",
       "timeSeconds": 458,
@@ -2285,7 +2294,7 @@
       "jagexGroupId": 247309
     },
     {
-      "globalRank": 254,
+      "globalRank": 255,
       "rsn": "Sham Piety",
       "normalizedRsn": "sham piety",
       "timeSeconds": 458,
@@ -2294,7 +2303,7 @@
       "jagexGroupId": 257433
     },
     {
-      "globalRank": 255,
+      "globalRank": 256,
       "rsn": "Im Matt",
       "normalizedRsn": "im matt",
       "timeSeconds": 459,
@@ -2303,7 +2312,7 @@
       "jagexGroupId": 247201
     },
     {
-      "globalRank": 256,
+      "globalRank": 257,
       "rsn": "Adult Mom",
       "normalizedRsn": "adult mom",
       "timeSeconds": 460,
@@ -2312,7 +2321,7 @@
       "jagexGroupId": 254121
     },
     {
-      "globalRank": 257,
+      "globalRank": 258,
       "rsn": "Lan a",
       "normalizedRsn": "lan a",
       "timeSeconds": 461,
@@ -2321,7 +2330,7 @@
       "jagexGroupId": 246355
     },
     {
-      "globalRank": 258,
+      "globalRank": 259,
       "rsn": "SimplyKarma",
       "normalizedRsn": "simplykarma",
       "timeSeconds": 462,
@@ -2330,7 +2339,7 @@
       "jagexGroupId": 249645
     },
     {
-      "globalRank": 259,
+      "globalRank": 260,
       "rsn": "Chub Fondu",
       "normalizedRsn": "chub fondu",
       "timeSeconds": 463,
@@ -2339,7 +2348,7 @@
       "jagexGroupId": 249027
     },
     {
-      "globalRank": 260,
+      "globalRank": 261,
       "rsn": "Joaq",
       "normalizedRsn": "joaq",
       "timeSeconds": 463,
@@ -2348,7 +2357,7 @@
       "jagexGroupId": 272579
     },
     {
-      "globalRank": 261,
+      "globalRank": 262,
       "rsn": "Leatherface",
       "normalizedRsn": "leatherface",
       "timeSeconds": 463,
@@ -2357,7 +2366,7 @@
       "jagexGroupId": 253920
     },
     {
-      "globalRank": 262,
+      "globalRank": 263,
       "rsn": "Brewer",
       "normalizedRsn": "brewer",
       "timeSeconds": 464,
@@ -2366,22 +2375,13 @@
       "jagexGroupId": 249167
     },
     {
-      "globalRank": 263,
+      "globalRank": 264,
       "rsn": "B urn",
       "normalizedRsn": "b urn",
       "timeSeconds": 465,
       "exactTimeSeconds": 465,
       "officialCompletedAt": "2026-05-22T13:02:50.000Z",
       "jagexGroupId": 246358
-    },
-    {
-      "globalRank": 264,
-      "rsn": "Big",
-      "normalizedRsn": "big",
-      "timeSeconds": 465,
-      "exactTimeSeconds": 465.6,
-      "officialCompletedAt": "2026-12-23T00:40:53.000Z",
-      "jagexGroupId": 325108
     },
     {
       "globalRank": 265,
