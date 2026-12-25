@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 76,
+  "nextEventSeq": 78,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9551,6 +9551,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31104,
       "eventCount": 1
+    },
+    {
+      "timestamp": "2026-12-25T14:04:11.792Z",
+      "source": "api",
+      "dataHash": "10f2be99bcede47daa22f3b93da7164b86037415114a90e73ab6b83bee8e71fc",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31120,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -10382,6 +10391,36 @@
       "oldGlobalRank": 264,
       "newGlobalRank": 175,
       "officialCompletedAt": "2026-12-25T02:54:16.000Z"
+    },
+    {
+      "id": "ev_000076",
+      "timestamp": "2026-12-25T14:04:11.792Z",
+      "type": "pb_improved",
+      "accountId": "acc_00088",
+      "rsn": "I Call Dibs",
+      "oldTimeSeconds": 367,
+      "newTimeSeconds": 366,
+      "oldExactTimeSeconds": 367.8,
+      "newExactTimeSeconds": 366,
+      "improvementSeconds": 1,
+      "oldGlobalRank": 103,
+      "newGlobalRank": 100,
+      "officialCompletedAt": "2026-12-25T10:32:55.000Z"
+    },
+    {
+      "id": "ev_000077",
+      "timestamp": "2026-12-25T14:04:11.792Z",
+      "type": "pb_improved",
+      "accountId": "acc_00465",
+      "rsn": "Iukkas",
+      "oldTimeSeconds": 571,
+      "newTimeSeconds": 567,
+      "oldExactTimeSeconds": 571.8,
+      "newExactTimeSeconds": 567.6,
+      "improvementSeconds": 4,
+      "oldGlobalRank": 484,
+      "newGlobalRank": 468,
+      "officialCompletedAt": "2026-12-25T12:55:39.000Z"
     }
   ]
 }
