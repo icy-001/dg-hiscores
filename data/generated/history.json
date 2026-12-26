@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 81,
+  "nextEventSeq": 82,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9569,6 +9569,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31160,
       "eventCount": 3
+    },
+    {
+      "timestamp": "2026-12-26T13:18:37.736Z",
+      "source": "api",
+      "dataHash": "45284185cfa2e0dabad0ffc0c4c6478803c8f67bb932077bb6c47a2ded949e5f",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31211,
+      "eventCount": 1
     }
   ],
   "events": [
@@ -10470,6 +10479,21 @@
       "oldGlobalRank": 784,
       "newGlobalRank": 588,
       "officialCompletedAt": "2026-12-25T21:16:52.000Z"
+    },
+    {
+      "id": "ev_000081",
+      "timestamp": "2026-12-26T13:18:37.736Z",
+      "type": "pb_improved",
+      "accountId": "acc_00810",
+      "rsn": "Numeracy",
+      "oldTimeSeconds": 567,
+      "newTimeSeconds": 526,
+      "oldExactTimeSeconds": 567,
+      "newExactTimeSeconds": 526.2,
+      "improvementSeconds": 41,
+      "oldGlobalRank": 466,
+      "newGlobalRank": 360,
+      "officialCompletedAt": "2026-12-26T06:14:13.000Z"
     }
   ]
 }
