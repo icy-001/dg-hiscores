@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 82,
+  "nextEventSeq": 84,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9578,6 +9578,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31211,
       "eventCount": 1
+    },
+    {
+      "timestamp": "2026-12-27T05:54:51.058Z",
+      "source": "api",
+      "dataHash": "8c7926565de148822bc82cb54fe09ab669fb4702ac24e229224326c4824f1853",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31282,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -10494,6 +10503,31 @@
       "oldGlobalRank": 466,
       "newGlobalRank": 360,
       "officialCompletedAt": "2026-12-26T06:14:13.000Z"
+    },
+    {
+      "id": "ev_000082",
+      "timestamp": "2026-12-27T05:54:51.058Z",
+      "type": "pb_improved",
+      "accountId": "acc_00987",
+      "rsn": "Big",
+      "oldTimeSeconds": 423,
+      "newTimeSeconds": 401,
+      "oldExactTimeSeconds": 423.6,
+      "newExactTimeSeconds": 401.4,
+      "improvementSeconds": 22,
+      "oldGlobalRank": 175,
+      "newGlobalRank": 140,
+      "officialCompletedAt": "2026-12-27T02:38:07.000Z"
+    },
+    {
+      "id": "ev_000083",
+      "timestamp": "2026-12-27T05:54:51.058Z",
+      "type": "renamed",
+      "accountId": "acc_00355",
+      "fromRsn": "D B Cooper",
+      "toRsn": "Nakyung",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
     }
   ]
 }
