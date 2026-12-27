@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 84,
+  "nextEventSeq": 85,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9587,6 +9587,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31282,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2026-12-27T13:29:27.289Z",
+      "source": "api",
+      "dataHash": "bee70bf56bfbd0197ee098b1781aeb592ca13265d3d735f8e7516dfaf126e600",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31307,
+      "eventCount": 1
     }
   ],
   "events": [
@@ -10526,6 +10535,16 @@
       "accountId": "acc_00355",
       "fromRsn": "D B Cooper",
       "toRsn": "Nakyung",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000084",
+      "timestamp": "2026-12-27T13:29:27.289Z",
+      "type": "renamed",
+      "accountId": "acc_00420",
+      "fromRsn": "Etsion",
+      "toRsn": "Roombyroom",
       "mergedFromAccountId": null,
       "confirmedBy": "jagex_id"
     }

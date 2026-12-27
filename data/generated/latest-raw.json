@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "api",
   "sourceUrl": "https://secure.runescape.com/m=group_hiscores/v1/groups",
-  "fetchedAt": "2026-12-27T05:54:51.058Z",
-  "dataHash": "8c7926565de148822bc82cb54fe09ab669fb4702ac24e229224326c4824f1853",
+  "fetchedAt": "2026-12-27T13:29:27.289Z",
+  "dataHash": "bee70bf56bfbd0197ee098b1781aeb592ca13265d3d735f8e7516dfaf126e600",
   "trackedLimit": 1000,
-  "totalOfficialEntries": 31282,
+  "totalOfficialEntries": 31307,
   "entries": [
     {
       "globalRank": 1,
@@ -3960,8 +3960,8 @@
     },
     {
       "globalRank": 440,
-      "rsn": "Etsion",
-      "normalizedRsn": "etsion",
+      "rsn": "Roombyroom",
+      "normalizedRsn": "roombyroom",
       "timeSeconds": 558,
       "exactTimeSeconds": 558.6,
       "officialCompletedAt": "2026-07-06T08:36:44.000Z",
