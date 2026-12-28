@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 85,
+  "nextEventSeq": 88,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9596,6 +9596,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31307,
       "eventCount": 1
+    },
+    {
+      "timestamp": "2026-12-28T06:50:03.906Z",
+      "source": "api",
+      "dataHash": "abfb54066d89b75328e96fd97f77c2f9ac6425f2b3232b22c99ba81f6d3fee0d",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31407,
+      "eventCount": 3
     }
   ],
   "events": [
@@ -10547,6 +10556,42 @@
       "toRsn": "Roombyroom",
       "mergedFromAccountId": null,
       "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000085",
+      "timestamp": "2026-12-28T06:50:03.906Z",
+      "type": "pb_improved",
+      "accountId": "acc_00133",
+      "rsn": "Stay at Home",
+      "oldTimeSeconds": 387,
+      "newTimeSeconds": 357,
+      "oldExactTimeSeconds": 387,
+      "newExactTimeSeconds": 357,
+      "improvementSeconds": 30,
+      "oldGlobalRank": 131,
+      "newGlobalRank": 82,
+      "officialCompletedAt": "2026-12-28T03:07:07.000Z"
+    },
+    {
+      "id": "ev_000086",
+      "timestamp": "2026-12-28T06:50:03.906Z",
+      "type": "first_observed",
+      "accountId": "acc_01000",
+      "rsn": "Paly",
+      "globalRank": 710,
+      "timeSeconds": 622,
+      "exactTimeSeconds": 622.2,
+      "officialCompletedAt": "2026-12-28T02:14:03.000Z",
+      "jagexGroupId": 329031
+    },
+    {
+      "id": "ev_000087",
+      "timestamp": "2026-12-28T06:50:03.906Z",
+      "type": "left_range",
+      "accountId": "acc_00974",
+      "rsn": "Mangaruru",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 675
     }
   ]
 }
