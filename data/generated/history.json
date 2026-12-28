@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 88,
+  "nextEventSeq": 94,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9605,6 +9605,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31407,
       "eventCount": 3
+    },
+    {
+      "timestamp": "2026-12-28T22:36:03.012Z",
+      "source": "api",
+      "dataHash": "26aeb52793ea3bbe8ccb3cbea97b07ce51c35f0af93cb6cdd894b854c95f53d0",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31484,
+      "eventCount": 6
     }
   ],
   "events": [
@@ -10590,6 +10599,72 @@
       "type": "left_range",
       "accountId": "acc_00974",
       "rsn": "Mangaruru",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 675
+    },
+    {
+      "id": "ev_000088",
+      "timestamp": "2026-12-28T22:36:03.012Z",
+      "type": "renamed",
+      "accountId": "acc_00228",
+      "fromRsn": "Gims hc",
+      "toRsn": "Gims dead hc",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000089",
+      "timestamp": "2026-12-28T22:36:03.012Z",
+      "type": "renamed",
+      "accountId": "acc_00383",
+      "fromRsn": "Clueist",
+      "toRsn": "Mujika",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000090",
+      "timestamp": "2026-12-28T22:36:03.012Z",
+      "type": "pb_improved",
+      "accountId": "acc_00743",
+      "rsn": "MindyGAZ",
+      "oldTimeSeconds": 634,
+      "newTimeSeconds": 573,
+      "oldExactTimeSeconds": 634.8,
+      "newExactTimeSeconds": 573,
+      "improvementSeconds": 61,
+      "oldGlobalRank": 767,
+      "newGlobalRank": 487,
+      "officialCompletedAt": "2026-12-28T14:41:10.000Z"
+    },
+    {
+      "id": "ev_000091",
+      "timestamp": "2026-12-28T22:36:03.012Z",
+      "type": "renamed",
+      "accountId": "acc_00532",
+      "fromRsn": "Jn x",
+      "toRsn": "Paradoksi",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000092",
+      "timestamp": "2026-12-28T22:36:03.012Z",
+      "type": "first_observed",
+      "accountId": "acc_01001",
+      "rsn": "Cinnyo",
+      "globalRank": 872,
+      "timeSeconds": 652,
+      "exactTimeSeconds": 652.8,
+      "officialCompletedAt": "2026-12-28T09:28:39.000Z",
+      "jagexGroupId": 329173
+    },
+    {
+      "id": "ev_000093",
+      "timestamp": "2026-12-28T22:36:03.012Z",
+      "type": "left_range",
+      "accountId": "acc_00973",
+      "rsn": "EisenRichie",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 675
     }
