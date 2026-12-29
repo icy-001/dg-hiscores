@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 94,
+  "nextEventSeq": 96,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9614,6 +9614,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31484,
       "eventCount": 6
+    },
+    {
+      "timestamp": "2026-12-29T07:17:58.107Z",
+      "source": "api",
+      "dataHash": "3b3b94bc95ce965b0e9ee50ce7e48d0025d77a365e6901d187494c7832c7c278",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31525,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -10667,6 +10676,31 @@
       "rsn": "EisenRichie",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 675
+    },
+    {
+      "id": "ev_000094",
+      "timestamp": "2026-12-29T07:17:58.107Z",
+      "type": "renamed",
+      "accountId": "acc_00008",
+      "fromRsn": "Proverbs 4",
+      "toRsn": "I Have Faith",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000095",
+      "timestamp": "2026-12-29T07:17:58.107Z",
+      "type": "pb_improved",
+      "accountId": "acc_00987",
+      "rsn": "Big",
+      "oldTimeSeconds": 401,
+      "newTimeSeconds": 384,
+      "oldExactTimeSeconds": 401.4,
+      "newExactTimeSeconds": 384.6,
+      "improvementSeconds": 17,
+      "oldGlobalRank": 140,
+      "newGlobalRank": 129,
+      "officialCompletedAt": "2026-12-29T02:00:02.000Z"
     }
   ]
 }
