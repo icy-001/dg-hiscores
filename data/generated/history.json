@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 96,
+  "nextEventSeq": 100,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9623,6 +9623,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31525,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2026-12-29T20:04:29.341Z",
+      "source": "api",
+      "dataHash": "cade22af38fa68606b9d2b32e360694682b948747155e88ecf5f80ce4179cfa1",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31589,
+      "eventCount": 4
     }
   ],
   "events": [
@@ -10701,6 +10710,48 @@
       "oldGlobalRank": 140,
       "newGlobalRank": 129,
       "officialCompletedAt": "2026-12-29T02:00:02.000Z"
+    },
+    {
+      "id": "ev_000096",
+      "timestamp": "2026-12-29T20:04:29.341Z",
+      "type": "first_observed",
+      "accountId": "acc_01002",
+      "rsn": "Kjell",
+      "globalRank": 764,
+      "timeSeconds": 633,
+      "exactTimeSeconds": 633.6,
+      "officialCompletedAt": "2026-12-29T12:22:36.000Z",
+      "jagexGroupId": 329576
+    },
+    {
+      "id": "ev_000097",
+      "timestamp": "2026-12-29T20:04:29.341Z",
+      "type": "first_observed",
+      "accountId": "acc_01003",
+      "rsn": "fishwater21",
+      "globalRank": 875,
+      "timeSeconds": 653,
+      "exactTimeSeconds": 653.4,
+      "officialCompletedAt": "2026-12-29T19:00:08.000Z",
+      "jagexGroupId": 248499
+    },
+    {
+      "id": "ev_000098",
+      "timestamp": "2026-12-29T20:04:29.341Z",
+      "type": "left_range",
+      "accountId": "acc_00971",
+      "rsn": "Cam Dalf",
+      "lastGlobalRank": 999,
+      "lastTimeSeconds": 675
+    },
+    {
+      "id": "ev_000099",
+      "timestamp": "2026-12-29T20:04:29.341Z",
+      "type": "left_range",
+      "accountId": "acc_00972",
+      "rsn": "Pvris",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 675
     }
   ]
 }
