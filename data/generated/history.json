@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 101,
+  "nextEventSeq": 106,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9641,6 +9641,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31638,
       "eventCount": 1
+    },
+    {
+      "timestamp": "2026-12-30T23:42:26.752Z",
+      "source": "api",
+      "dataHash": "a7b9b89209fadefa31f404d6d576966f0c0705d10209cfd20f14ed72b5fbed8c",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31717,
+      "eventCount": 5
     }
   ],
   "events": [
@@ -10776,6 +10785,72 @@
       "oldGlobalRank": 381,
       "newGlobalRank": 365,
       "officialCompletedAt": "2026-12-30T01:10:55.000Z"
+    },
+    {
+      "id": "ev_000101",
+      "timestamp": "2026-12-30T23:42:26.752Z",
+      "type": "pb_improved",
+      "accountId": "acc_00088",
+      "rsn": "I Call Dibs",
+      "oldTimeSeconds": 366,
+      "newTimeSeconds": 345,
+      "oldExactTimeSeconds": 366,
+      "newExactTimeSeconds": 345.6,
+      "improvementSeconds": 21,
+      "oldGlobalRank": 101,
+      "newGlobalRank": 49,
+      "officialCompletedAt": "2026-12-30T13:40:17.000Z"
+    },
+    {
+      "id": "ev_000102",
+      "timestamp": "2026-12-30T23:42:26.752Z",
+      "type": "pb_improved",
+      "accountId": "acc_00058",
+      "rsn": "Fake Lorenz",
+      "oldTimeSeconds": 354,
+      "newTimeSeconds": 350,
+      "oldExactTimeSeconds": 354.6,
+      "newExactTimeSeconds": 350.4,
+      "improvementSeconds": 4,
+      "oldGlobalRank": 70,
+      "newGlobalRank": 63,
+      "officialCompletedAt": "2026-12-30T17:33:21.000Z"
+    },
+    {
+      "id": "ev_000103",
+      "timestamp": "2026-12-30T23:42:26.752Z",
+      "type": "pb_improved",
+      "accountId": "acc_00810",
+      "rsn": "Numeracy",
+      "oldTimeSeconds": 526,
+      "newTimeSeconds": 522,
+      "oldExactTimeSeconds": 526.2,
+      "newExactTimeSeconds": 522,
+      "improvementSeconds": 4,
+      "oldGlobalRank": 360,
+      "newGlobalRank": 357,
+      "officialCompletedAt": "2026-12-30T09:21:17.000Z"
+    },
+    {
+      "id": "ev_000104",
+      "timestamp": "2026-12-30T23:42:26.752Z",
+      "type": "first_observed",
+      "accountId": "acc_01004",
+      "rsn": "Calvian",
+      "globalRank": 849,
+      "timeSeconds": 648,
+      "exactTimeSeconds": 648,
+      "officialCompletedAt": "2026-12-30T21:37:29.000Z",
+      "jagexGroupId": 323922
+    },
+    {
+      "id": "ev_000105",
+      "timestamp": "2026-12-30T23:42:26.752Z",
+      "type": "left_range",
+      "accountId": "acc_00970",
+      "rsn": "Task Clues",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 674
     }
   ]
 }
