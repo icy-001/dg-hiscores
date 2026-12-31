@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 106,
+  "nextEventSeq": 108,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9650,6 +9650,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31717,
       "eventCount": 5
+    },
+    {
+      "timestamp": "2026-12-31T06:38:13.655Z",
+      "source": "api",
+      "dataHash": "c86f692403752aa1f3b5de32f63c3a1c402f7ce8eb98dbdbedf15027a37ea927",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31744,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -10851,6 +10860,31 @@
       "rsn": "Task Clues",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 674
+    },
+    {
+      "id": "ev_000106",
+      "timestamp": "2026-12-31T06:38:13.655Z",
+      "type": "pb_improved",
+      "accountId": "acc_shawniee",
+      "rsn": "Shawniee",
+      "oldTimeSeconds": 312,
+      "newTimeSeconds": 303,
+      "oldExactTimeSeconds": 312.6,
+      "newExactTimeSeconds": 303,
+      "improvementSeconds": 9,
+      "oldGlobalRank": 9,
+      "newGlobalRank": 6,
+      "officialCompletedAt": "2026-12-31T00:58:11.000Z"
+    },
+    {
+      "id": "ev_000107",
+      "timestamp": "2026-12-31T06:38:13.655Z",
+      "type": "renamed",
+      "accountId": "acc_00794",
+      "fromRsn": "Regret Trout",
+      "toRsn": "Toaster Bait",
+      "mergedFromAccountId": null,
+      "confirmedBy": "jagex_id"
     }
   ]
 }

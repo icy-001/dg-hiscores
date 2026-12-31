@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "api",
   "sourceUrl": "https://secure.runescape.com/m=group_hiscores/v1/groups",
-  "fetchedAt": "2026-12-30T23:42:26.752Z",
-  "dataHash": "a7b9b89209fadefa31f404d6d576966f0c0705d10209cfd20f14ed72b5fbed8c",
+  "fetchedAt": "2026-12-31T06:38:13.655Z",
+  "dataHash": "c86f692403752aa1f3b5de32f63c3a1c402f7ce8eb98dbdbedf15027a37ea927",
   "trackedLimit": 1000,
-  "totalOfficialEntries": 31717,
+  "totalOfficialEntries": 31744,
   "entries": [
     {
       "globalRank": 1,
@@ -54,6 +54,15 @@
     },
     {
       "globalRank": 6,
+      "rsn": "Shawniee",
+      "normalizedRsn": "shawniee",
+      "timeSeconds": 303,
+      "exactTimeSeconds": 303,
+      "officialCompletedAt": "2026-12-31T00:58:11.000Z",
+      "jagexGroupId": 248778
+    },
+    {
+      "globalRank": 7,
       "rsn": "Jadan",
       "normalizedRsn": "jadan",
       "timeSeconds": 309,
@@ -62,7 +71,7 @@
       "jagexGroupId": 253856
     },
     {
-      "globalRank": 7,
+      "globalRank": 8,
       "rsn": "Bon mi",
       "normalizedRsn": "bon mi",
       "timeSeconds": 311,
@@ -71,22 +80,13 @@
       "jagexGroupId": 246607
     },
     {
-      "globalRank": 8,
+      "globalRank": 9,
       "rsn": "FeIix",
       "normalizedRsn": "feiix",
       "timeSeconds": 312,
       "exactTimeSeconds": 312,
       "officialCompletedAt": "2026-11-15T15:36:03.000Z",
       "jagexGroupId": 246325
-    },
-    {
-      "globalRank": 9,
-      "rsn": "Shawniee",
-      "normalizedRsn": "shawniee",
-      "timeSeconds": 312,
-      "exactTimeSeconds": 312.6,
-      "officialCompletedAt": "2026-12-03T23:12:23.000Z",
-      "jagexGroupId": 248778
     },
     {
       "globalRank": 10,
@@ -7371,8 +7371,8 @@
     },
     {
       "globalRank": 819,
-      "rsn": "Regret Trout",
-      "normalizedRsn": "regret trout",
+      "rsn": "Toaster Bait",
+      "normalizedRsn": "toaster bait",
       "timeSeconds": 643,
       "exactTimeSeconds": 643.2,
       "officialCompletedAt": "2026-05-18T11:38:25.000Z",
