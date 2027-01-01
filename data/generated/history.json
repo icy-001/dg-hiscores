@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 112,
+  "nextEventSeq": 114,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9668,6 +9668,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31836,
       "eventCount": 4
+    },
+    {
+      "timestamp": "2027-01-01T19:57:42.519Z",
+      "source": "api",
+      "dataHash": "b77fec21e4ec665bbf9f6f67957098849a9834e1c1855b22c10b51cf37f0ca06",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31894,
+      "eventCount": 2
     }
   ],
   "events": [
@@ -10943,6 +10952,27 @@
       "type": "left_range",
       "accountId": "acc_00969",
       "rsn": "Elffriend",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 674
+    },
+    {
+      "id": "ev_000112",
+      "timestamp": "2027-01-01T19:57:42.519Z",
+      "type": "first_observed",
+      "accountId": "acc_01006",
+      "rsn": "CloudMonkey2",
+      "globalRank": 701,
+      "timeSeconds": 620,
+      "exactTimeSeconds": 620.4,
+      "officialCompletedAt": "2027-01-01T18:39:23.000Z",
+      "jagexGroupId": 319587
+    },
+    {
+      "id": "ev_000113",
+      "timestamp": "2027-01-01T19:57:42.519Z",
+      "type": "left_range",
+      "accountId": "acc_00968",
+      "rsn": "Fe Singer",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 674
     }
