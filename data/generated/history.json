@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 108,
+  "nextEventSeq": 112,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9659,6 +9659,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31744,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2027-01-01T07:05:40.917Z",
+      "source": "api",
+      "dataHash": "7a2a852cc348945afce723d4f83ad97341c9e1d1f84fe8c2180cdb0a3b9d2463",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31836,
+      "eventCount": 4
     }
   ],
   "events": [
@@ -10885,6 +10894,57 @@
       "toRsn": "Toaster Bait",
       "mergedFromAccountId": null,
       "confirmedBy": "jagex_id"
+    },
+    {
+      "id": "ev_000108",
+      "timestamp": "2027-01-01T07:05:40.917Z",
+      "type": "pb_improved",
+      "accountId": "acc_00987",
+      "rsn": "Big",
+      "oldTimeSeconds": 384,
+      "newTimeSeconds": 376,
+      "oldExactTimeSeconds": 384.6,
+      "newExactTimeSeconds": 376.2,
+      "improvementSeconds": 8,
+      "oldGlobalRank": 129,
+      "newGlobalRank": 124,
+      "officialCompletedAt": "2027-01-01T04:22:35.000Z"
+    },
+    {
+      "id": "ev_000109",
+      "timestamp": "2027-01-01T07:05:40.917Z",
+      "type": "pb_improved",
+      "accountId": "acc_00340",
+      "rsn": "Sments",
+      "oldTimeSeconds": 525,
+      "newTimeSeconds": 495,
+      "oldExactTimeSeconds": 525,
+      "newExactTimeSeconds": 495.6,
+      "improvementSeconds": 30,
+      "oldGlobalRank": 359,
+      "newGlobalRank": 319,
+      "officialCompletedAt": "2026-12-31T20:31:37.000Z"
+    },
+    {
+      "id": "ev_000110",
+      "timestamp": "2027-01-01T07:05:40.917Z",
+      "type": "first_observed",
+      "accountId": "acc_01005",
+      "rsn": "RiverNGTFO",
+      "globalRank": 982,
+      "timeSeconds": 671,
+      "exactTimeSeconds": 671.4,
+      "officialCompletedAt": "2027-01-01T03:57:57.000Z",
+      "jagexGroupId": 301628
+    },
+    {
+      "id": "ev_000111",
+      "timestamp": "2027-01-01T07:05:40.917Z",
+      "type": "left_range",
+      "accountId": "acc_00969",
+      "rsn": "Elffriend",
+      "lastGlobalRank": 1000,
+      "lastTimeSeconds": 674
     }
   ]
 }
