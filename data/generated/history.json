@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "nextEventSeq": 114,
+  "nextEventSeq": 115,
   "checkpoints": [
     {
       "timestamp": "2026-12-16T19:09:34.409Z",
@@ -9677,6 +9677,15 @@
       "trackedCount": 1000,
       "totalOfficialEntries": 31894,
       "eventCount": 2
+    },
+    {
+      "timestamp": "2027-01-02T06:36:27.924Z",
+      "source": "api",
+      "dataHash": "52521549068d61bd04a4c27ff3cf583d4fc291bdb943297b9c7f7d4cc1364a4e",
+      "trackedLimit": 1000,
+      "trackedCount": 1000,
+      "totalOfficialEntries": 31961,
+      "eventCount": 1
     }
   ],
   "events": [
@@ -10975,6 +10984,21 @@
       "rsn": "Fe Singer",
       "lastGlobalRank": 1000,
       "lastTimeSeconds": 674
+    },
+    {
+      "id": "ev_000114",
+      "timestamp": "2027-01-02T06:36:27.924Z",
+      "type": "pb_improved",
+      "accountId": "acc_00340",
+      "rsn": "Sments",
+      "oldTimeSeconds": 495,
+      "newTimeSeconds": 471,
+      "oldExactTimeSeconds": 495.6,
+      "newExactTimeSeconds": 471.6,
+      "improvementSeconds": 24,
+      "oldGlobalRank": 319,
+      "newGlobalRank": 273,
+      "officialCompletedAt": "2027-01-01T21:06:05.000Z"
     }
   ]
 }
